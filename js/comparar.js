@@ -45,6 +45,7 @@ export function prepararPrecios(datos, hoy) {
         formato: r.formato || null,
         mayorista: Boolean(r.mayorista),
         url,
+        dias,
         fecha: dias > 0 ? r.visto_el : null,
       },
     ];
@@ -73,6 +74,41 @@ export function compararCortes(precios, elegidos, opciones) {
     if (lista.length && (!ganador || lista[0].kilo < ganador.precio.kilo)) ganador = { corte, precio: lista[0] };
   }
   return { grupos, ganador };
+}
+
+/** Una súper oferta cuesta al menos este porcentaje menos que el precio típico de las otras tiendas. */
+export const MENOS_QUE_LAS_DEMAS = 20;
+
+/** Y su tienda la rebajó al menos este porcentaje: el "antes" solo no basta, porque puede venir inflado. */
+const REBAJA_MINIMA = 10;
+const OTRAS_TIENDAS_MINIMAS = 4;
+const DIAS_DE_OFERTA = 2;
+
+const porcentajeMenos = (precio, referencia) => Math.floor((1 - precio / referencia) * 100);
+
+function mediana(valores) {
+  const orden = [...valores].sort((a, b) => a - b);
+  const mitad = Math.floor(orden.length / 2);
+  return orden.length % 2 ? orden[mitad] : Math.round((orden[mitad - 1] + orden[mitad]) / 2);
+}
+
+/** La mejor rebaja de cada corte, si además es el precio más bajo y le gana lejos a las otras tiendas. */
+export function superOfertas(precios) {
+  const vigentes = precios.filter((p) => p.dias <= DIAS_DE_OFERTA);
+  return CORTES.flatMap((corte) => {
+    const lista = compararCorte(vigentes, corte.id);
+    const masBaratas = lista.filter((p) => p.kilo === lista[0].kilo);
+    // Entre las que empatan se prefiere la que no pone condiciones.
+    const [precio] = masBaratas
+      .filter((p) => p.antes && porcentajeMenos(p.kilo, p.antes) >= REBAJA_MINIMA)
+      .sort((a, b) => a.notas.length - b.notas.length || b.antes - a.antes);
+    const otras = lista.filter((p) => p !== precio);
+    if (!precio || otras.length < OTRAS_TIENDAS_MINIMAS) return [];
+    const tipico = mediana(otras.map((p) => p.kilo));
+    const menos = porcentajeMenos(precio.kilo, tipico);
+    if (menos < MENOS_QUE_LAS_DEMAS) return [];
+    return [{ corte, precio, tipico, tiendas: otras.length, menos, iguales: masBaratas.filter((p) => p !== precio) }];
+  }).sort((a, b) => b.menos - a.menos);
 }
 
 const formatoPesos = new Intl.NumberFormat('es-CL', { maximumFractionDigits: 0 });

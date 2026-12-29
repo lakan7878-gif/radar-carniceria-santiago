@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import {
   CORTES_HABITUALES, compararCorte, compararCortes, detalleFormato, elegidosAlAbrir, enPesos, prepararPrecios,
+  superOfertas,
 } from '../js/comparar.js';
 import { combinarPrecios, leerTienda } from '../scripts/buscar_precios.js';
 import { calcularKilo, crearRegistros, kilosDe, pesos, quitarDudosos, reconocerCorte } from '../scripts/precio_kilo.js';
@@ -308,6 +309,31 @@ test('un corte habitual nuevo se suma a lo ya elegido, y si se quita no vuelve',
   assert.deepEqual(elegidosAlAbrir(['filete', 'palanca', 'inventado']), ['filete', 'palanca', 'sobrecostilla']);
   assert.deepEqual(elegidosAlAbrir({ elegidos: ['filete'], habituales: CORTES_HABITUALES }), ['filete']);
   assert.deepEqual(elegidosAlAbrir({ elegidos: [], habituales: CORTES_HABITUALES }), []);
+});
+
+test('súper oferta: rebajada por la tienda y lejos bajo las demás', () => {
+  const ofertas = (corte, filas) =>
+    superOfertas(
+      filas.map(([tienda, kilo, antes = null, extra = {}]) => ({
+        corte, tienda, idTienda: tienda, kilo, antes, notas: [], dias: 0, mayorista: false, ...extra,
+      })),
+    );
+  const demas = [['B', 11000], ['C', 12000], ['D', 12000], ['E', 13000]];
+
+  const [oferta] = ofertas('filete', [['A', 9000, 12000], ...demas]);
+  assert.deepEqual([oferta.corte.id, oferta.precio.tienda, oferta.tipico, oferta.tiendas, oferta.menos], ['filete', 'A', 12000, 4, 25]);
+
+  assert.equal(ofertas('filete', [['A', 9000], ...demas]).length, 0, 'barata, pero sin rebaja');
+  assert.equal(ofertas('filete', [['A', 9000, 9300], ...demas]).length, 0, 'rebaja de adorno');
+  assert.equal(ofertas('filete', [['A', 10900, 25000], ...demas]).length, 0, '"antes" inflado con precio común');
+  assert.equal(ofertas('filete', [['A', 9000, 12000], ['F', 8900], ...demas]).length, 0, 'otra tienda la vende más barata');
+  assert.equal(ofertas('filete', [['A', 9000, 12000], ...demas.slice(1)]).length, 0, 'muy pocas tiendas para comparar');
+  assert.equal(ofertas('filete', [['A', 9000, 12000, { dias: 3 }], ...demas]).length, 0, 'precio viejo');
+  assert.equal(ofertas('filete', [['A', 9000, 12000, { mayorista: true }], ...demas]).length, 0, 'solo al por mayor');
+
+  const [empate] = ofertas('filete', [['A', 9000, 12000, { notas: ['Precio del Club'] }], ['F', 9000, 11000], ...demas]);
+  assert.deepEqual([empate.precio.tienda, empate.iguales.map((p) => p.tienda)], ['F', ['A']]);
+  assert.deepEqual(superOfertas([]), []);
 });
 
 test('explica cuánto hay que comprar', () => {

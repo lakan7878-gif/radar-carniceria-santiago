@@ -1,6 +1,6 @@
 # Radar Carnicero Santiago
 
-Muestra las carnicerías de la Región Metropolitana que abrieron en los últimos 30 días o abrirán en los próximos 30, con sus ofertas de inauguración. También compara el precio por kilo de cada corte en 18 tiendas. Se actualiza sola todos los días a las 09:00 y funciona gratis con GitHub Pages, GitHub Actions y el plan gratuito de Tavily.
+Muestra las carnicerías de la Región Metropolitana que abrieron en los últimos 30 días o abrirán en los próximos 30, con sus ofertas de inauguración. También destaca las súper ofertas de carne del día y compara el precio por kilo de cada corte en 18 tiendas. Se actualiza sola todos los días a las 09:00 y funciona gratis con GitHub Pages, GitHub Actions y el plan gratuito de Tavily.
 
 > `data/aperturas.json` trae 8 locales **inventados** para probar la página. Se borran solos en la primera búsqueda automática.
 
@@ -74,6 +74,8 @@ El filtro puede equivocarse: abre la publicación antes de cruzar la ciudad.
 - **Qué se descarta:** adobados, ahumados, packs y molidas; productos agotados; precios sin peso claro, y los que cuestan menos de la mitad que en las demás tiendas.
 - **Mayoristas:** las piezas o cajas de 5 kg o más solo compiten si activas "Incluir piezas enteras y cajas mayoristas".
 - **Si una tienda no responde:** se muestra su último precio, con la fecha, por hasta 7 días.
+
+**Súper ofertas:** un corte aparece solo si su tienda lo rebajó al menos 10%, es el precio más bajo de todos y cuesta al menos 20% menos que el precio típico (la mediana) de las otras tiendas. Así no se cuela un "antes" inflado. Se comparan mínimo 5 tiendas, con precios de hasta 2 días y sin contar mayoristas. Los porcentajes están en `js/comparar.js` (`MENOS_QUE_LAS_DEMAS` y `REBAJA_MINIMA`).
 
 Si una tienda cambia su página, su lector puede dejar de funcionar. En Actions aparece como "Tiendas sin leer". Para actualizar los precios desde tu computador:
 

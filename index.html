@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Radar Carnicero Santiago</title>
-  <meta name="description" content="Carnicerías que acaban de abrir o están por abrir en Santiago, y en qué tienda está más barato el kilo de cada corte.">
+  <meta name="description" content="Carnicerías que acaban de abrir o están por abrir en Santiago, las súper ofertas de carne del día y en qué tienda está más barato cada corte.">
   <meta name="theme-color" content="#ae122a">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ae122a'/%3E%3Cpath d='M4 24a12 12 0 0 1 24 0Z' fill='%23fff'/%3E%3Cpath d='m14.6 24 1.4-10 1.4 10Z' fill='%232b0d13'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,12 +15,14 @@
 </head>
 <body>
   <a class="saltar" href="#lista">Ir a la lista de locales</a>
+  <a class="saltar" href="#ofertas">Ir a las súper ofertas</a>
   <a class="saltar" href="#precios">Ir a los precios de la carne</a>
 
   <header class="cabecera">
     <nav class="ancho secciones" aria-label="Secciones">
       <a href="#aperturas">Aperturas</a>
-      <a href="#precios">Precios de la carne</a>
+      <a href="#ofertas">Súper ofertas</a>
+      <a href="#precios">Precios</a>
     </nav>
     <div class="ancho cabecera-interior">
       <div class="presentacion">
@@ -82,6 +84,16 @@
       </section>
       <noscript><p class="aviso">Esta página necesita JavaScript para mostrar las aperturas y los precios.</p></noscript>
     </div>
+
+    <section class="ofertas" id="ofertas" aria-labelledby="titulo-ofertas" tabindex="-1">
+      <div class="ancho">
+        <div class="ofertas-titulo">
+          <h2 id="titulo-ofertas">Súper ofertas de hoy</h2>
+          <p id="ofertas-resumen">Buscando rebajas…</p>
+        </div>
+        <ul class="carteles" id="ofertas-lista" hidden></ul>
+      </div>
+    </section>
 
     <section class="precios" id="precios" aria-labelledby="titulo-precios" tabindex="-1">
       <div class="ancho">

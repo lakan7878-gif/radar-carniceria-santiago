@@ -1,9 +1,11 @@
 // Sección "¿Dónde está más barata la carne?".
 
 import { CORTES } from './cortes.js';
-import { CORTES_HABITUALES, compararCortes, detalleFormato, elegidosAlAbrir, enPesos, prepararPrecios } from './comparar.js';
-import { fechaCorta, hoyEnSantiago, momentoLegible } from './fechas.js';
+import { CORTES_HABITUALES, compararCortes, elegidosAlAbrir, enPesos, prepararPrecios } from './comparar.js';
+import { hoyEnSantiago, momentoLegible } from './fechas.js';
 import { sinTildes } from './locales.js';
+import { avisarSinOfertas, pintarOfertas } from './ofertas.js';
+import { detalles, enlaceTienda } from './producto.js';
 import { el } from './dom.js';
 
 const URL_DATOS = 'data/precios.json';
@@ -44,6 +46,7 @@ function ficha(corte) {
         else elegidos.delete(corte.id);
         guardarElegidos();
         pintar();
+        pintarOfertas(precios, elegidos);
       },
     }),
     el('span', null, corte.nombre),
@@ -64,24 +67,6 @@ function pintarFichas() {
       el('div', { class: 'fichas' }, otros.filter((c) => c.animal === animal).map(ficha)),
     );
   $('cortes-otros').replaceChildren(grupo('Vacuno', 'vacuno'), grupo('Cerdo', 'cerdo'));
-}
-
-function enlaceTienda(clase, precio, texto) {
-  return el(
-    'a',
-    {
-      class: clase,
-      href: precio.url,
-      target: '_blank',
-      rel: 'noopener noreferrer',
-      'aria-label': `${texto}: ${precio.producto} en ${precio.tienda} (se abre en otra pestaña)`,
-    },
-    texto,
-  );
-}
-
-function detalles(precio) {
-  return [detalleFormato(precio), ...precio.notas, precio.fecha && `Precio del ${fechaCorta(precio.fecha)}`].filter(Boolean);
 }
 
 /** El nombre del producto, salvo que solo repita el del corte. */
@@ -200,6 +185,7 @@ export async function cargarPrecios() {
     if (!respuesta.ok) throw new Error(`HTTP ${respuesta.status}`);
     const datos = await respuesta.json();
     precios = prepararPrecios(datos, hoyEnSantiago());
+    pintarOfertas(precios, elegidos);
     const tiendas = [...new Set(precios.map((p) => p.tienda))].sort((a, b) => a.localeCompare(b, 'es'));
     if (tiendas.length === 0) {
       $('precios-resumen').textContent = 'No hay precios de los últimos 7 días. Se vuelven a leer todos los días a las 09:00.';
@@ -218,6 +204,7 @@ export async function cargarPrecios() {
   } catch (error) {
     // Si ya había precios en pantalla, se quedan.
     if (precios.length) return;
+    avisarSinOfertas();
     $('precios-resumen').textContent = `No se pudieron cargar los precios. Revisa tu conexión y vuelve a intentar. (${error.message})`;
     $('precios-resultado').replaceChildren(
       el('button', { class: 'boton boton-borde', type: 'button', onclick: cargarPrecios }, 'Reintentar'),
