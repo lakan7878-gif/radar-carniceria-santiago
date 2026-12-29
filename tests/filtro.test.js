@@ -169,6 +169,21 @@ test('descarta otras regiones y otros países', () => {
   descartar({ title: 'Carnicería Pepe', content: 'Inauguración de la carnicería en Santiago de Compostela.', url: 'https://nota.com/x', ...fecha }, 'fuera de Chile');
 });
 
+// Titulares reales de 2025 y 2026 que el filtro botaba o que debe seguir separando.
+test('reconoce las formas en que la prensa anuncia una apertura', () => {
+  const nota = (title) => ({ title, url: 'https://diario.cl/nota', content: 'La cadena de carnicerías suma ventas al detalle.', published_date: '2026-12-20' });
+  assert.equal(aceptar(nota('Nueva apertura en Puente Alto: El Carnicero continúa su expansión')).comuna, 'Puente Alto');
+  assert.equal(aceptar(nota('El Carnicero abre su cuarto local en Puente Alto')).comuna, 'Puente Alto');
+  assert.equal(aceptar(nota('Doña Carne amplía presencia en el sector oriente y arriba a la comuna de Vitacura')).comuna, 'Vitacura');
+  descartar(nota('El Carnicero abre su primer local mayorista en Viña del Mar'), 'otra región de Chile');
+});
+
+test('una zona de reparto o un número de local no son una apertura', () => {
+  const post = (texto) => ({ title: 'Carnicería Don Pepe', url: 'https://www.instagram.com/p/REP/', content: `donpepe on December 26, 2026: "${texto}"` });
+  descartar(post('Llegamos a Maipú, Ñuñoa y Providencia. Lomo a $9.990. Santiago'), 'no anuncia apertura');
+  descartar(post('Visítanos en Av. Pajaritos 2840, local n° 5, Maipú'), 'no anuncia apertura');
+});
+
 // Los tres primeros resultados reales que el filtro aceptó por error.
 test('una calle o ciudad extranjera con nombre de comuna no es Santiago', () => {
   const fecha = { published_date: '2026-12-22' };

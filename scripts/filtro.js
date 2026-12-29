@@ -58,17 +58,22 @@ const CARNICERIA =
 // Un local de siempre también dice "abrimos hoy" o "abriremos el 24 hasta las 14".
 // Por eso "abrir" solo cuenta cuando se trata de un local, una sucursal o las puertas.
 const COSA_NUEVA = 'nuestr[oa]s?|(?:un[a]? )?(?:nuev|otr|segund|tercer)[oa]?s?|(?:sus |las )?puertas';
+const LOCAL = 'locales|local|sucursal|tienda|carniceria|sala de ventas|punto de venta';
+const COMUNAS_PLANAS = COMUNAS.map((c) => aplanar(c)).join('|');
 const APERTURA = new RegExp(
   [
     'gran (?:apertura|inauguracion)', 'pre ?inauguracion', 'inauguracion', 'inaugur(?:amos|aremos|ara|aran|aron|ando|ar|a|o)\\b',
     '(?:recien|recientemente) (?:inaugurad[oa]|abiert[oa])',
     '(?:nuev[oa]|proxim[oa]|segund[oa]|tercer[oa]?) (?:sucursal|local|tienda|sala de ventas|carniceria)\\b(?! (?:online|virtual|web|en linea))',
-    'nuev[oa]s (?:sucursales|locales|tiendas|carnicerias)', 'sucursal numero \\d+',
-    '(?:proxima|pronta|reciente) apertura', 'apertura de (?:su|nuestr[oa]|un[a]?|la|el)\\b',
+    'nuev[oa]s (?:sucursales|locales|tiendas|carnicerias)', '(?:sucursal|tienda) (?:numero|n[°º]) ?\\d+', 'nuevo punto de venta',
+    '(?:nueva|proxima|pronta|reciente) apertura', `apertura de (?:su|nuestr[oa]|un[a]?|la|el|${LOCAL})\\b`,
+    'marcha blanca', `(?:estren(?:a|o|amos)|sum(?:a|o|amos)) (?:\\S+ ){0,3}(?:${LOCAL})\\b`,
+    `(?:llega(?:mos|remos|ra)?|llego|arrib[ao]|aterriz[ao]|desembarc[ao]|se instala|se expande) (?:a|en) (?:la comuna|tu comuna|(?:${COMUNAS_PLANAS})\\b(?!,| y | e ))`, // "llegamos a Maipú, Ñuñoa y..." es reparto
+
     `apertura:? (?:(?:el|este|dia) |(?:${SEMANA}) \\d|\\d{1,2} de [a-z])`, 'dia de (?:la )?apertura',
-    'abr(?:e|io|en|ieron|ira|iran) (?:sus|las) puertas', 'abr(?:e|io|ira) (?:un )?(?:nuevo )?(?:local|sucursal|carniceria)\\b',
+    'abr(?:e|io|en|ieron|ira|iran) (?:sus|las) puertas', `abr(?:e|io|ira|iran|ieron) (?:\\S+ ){0,3}(?:${LOCAL})\\b`,
     `abr(?:imos|iremos) (?:muy pronto |pronto |hoy |manana )?(?:${COSA_NUEVA})\\b`,
-    'abriremos en (?!horario|navidad|feriado|la (?:manana|tarde))', '(?:por|al) fin abrimos', 'llega(?:mos|remos)? a (?:la comuna|tu comuna)',
+    'abriremos en (?!horario|navidad|feriado|la (?:manana|tarde))', '(?:por|al) fin abrimos',
     '(?:proximamente|muy pronto|pronto)\\b[^.!?\\n]{0,30}\\b(?:carniceria|local|sucursal|tienda|abri|apertura|inaugur)',
   ].map((p) => `\\b(?:${p})`).join('|'),
   'g',

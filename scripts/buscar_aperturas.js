@@ -59,6 +59,13 @@ export function crearConsultas(hoy, maximo = BUSQUEDAS_POR_DIA) {
 /** Error que afecta a todas las consultas: no tiene sentido seguir pidiendo. */
 export class ErrorDefinitivo extends Error {}
 
+/** Aviso visible en la página de la ejecución de GitHub Actions, sin abrir el registro. */
+function anotar(tipo, titulo, mensaje) {
+  if (!process.env.GITHUB_ACTIONS) return;
+  const escapado = mensaje.replaceAll('%', '%25').replaceAll('\r', '%0D').replaceAll('\n', '%0A');
+  console.log(`::${tipo} title=${titulo}::${escapado}`);
+}
+
 const esperar = (ms) => new Promise((listo) => setTimeout(listo, ms));
 
 export async function consultarTavily(consulta, clave, { fetch = globalThis.fetch, espera = ESPERA_MS } = {}) {
@@ -209,10 +216,17 @@ async function principal() {
     console.log(`  ${String(cantidad).padStart(3)}  ${razon}`);
   }
   // Para ajustar el filtro: carnicerías con anuncio de apertura que quedaron fuera.
-  console.log(`Casi aceptados: ${casi.length}`);
-  for (const c of casi.slice(0, CASI_EN_REGISTRO)) {
+  const lineasCasi = casi.slice(0, CASI_EN_REGISTRO).map((c) => {
     const titulo = String(c.titulo ?? '').replace(/\s+/g, ' ').slice(0, 90);
-    console.log(`  [${c.puntaje}] ${c.razon}: ${titulo} | ${c.url}`);
+    return `  [${c.puntaje}] ${c.razon}: ${titulo} | ${c.url}`;
+  });
+  console.log([`Casi aceptados: ${casi.length}`, ...lineasCasi].join('\n'));
+
+  const razones = [...descartes].map(([razon, cantidad]) => `${razon}: ${cantidad}`).join(', ');
+  anotar('notice', 'Resultado', `Resultados distintos: ${revisados}. Aceptados: ${aceptados.length}. Descartados: ${razones || 'ninguno'}.`);
+  if (casi.length) anotar('notice', 'Casi aceptados', lineasCasi.join('\n'));
+  if (exitosas < consultas.length) {
+    anotar('warning', 'Búsquedas incompletas', `Respondieron ${exitosas} de ${consultas.length}. Último error: ${ultimoError.message}`);
   }
 
   if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `nuevas=${nuevas}\n`);
