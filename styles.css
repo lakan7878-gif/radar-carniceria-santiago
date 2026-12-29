@@ -1,0 +1,738 @@
+/* Radar Carnicero Santiago
+   Rojo y blanco esmaltado de balanza, verde perejil de vitrina y la cartulina
+   amarilla con la que toda carnicería anuncia sus ofertas. */
+
+:root {
+  --carmin: #ae122a;
+  --carmin-hondo: #7f0a1c;
+  --perejil: #0b7142;
+  --cartulina: #ffe63b;
+  --tinta: #2b0d13;
+  --humo: #65525a;
+  --acero: #e7ecee;
+  --borde: #b9c3c7;
+  --blanco: #fff;
+
+  --letra: Archivo, "Arial Narrow", Arial, sans-serif;
+  --radio: 4px;
+
+  color-scheme: light;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--acero);
+  color: var(--tinta);
+  font: 400 1rem/1.45 var(--letra);
+  -webkit-text-size-adjust: 100%;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid var(--tinta);
+  outline-offset: 2px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+.ancho {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+
+.saltar {
+  position: absolute;
+  left: 16px;
+  top: -60px;
+  z-index: 2;
+  padding: 10px 14px;
+  background: var(--blanco);
+  color: var(--tinta);
+}
+
+.saltar:focus {
+  top: 8px;
+}
+
+/* Cabecera y dial */
+
+.cabecera {
+  background: var(--carmin);
+  color: var(--blanco);
+}
+
+.cabecera :focus-visible {
+  outline-color: var(--blanco);
+}
+
+.cabecera-interior {
+  display: grid;
+  gap: 14px;
+  padding-top: 18px;
+}
+
+.presentacion h1 {
+  font-size: clamp(1.7rem, 7.6vw, 2rem);
+  font-weight: 900;
+  font-stretch: 112%;
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.presentacion p {
+  margin-top: 6px;
+  max-width: 34rem;
+  font-size: 0.9375rem;
+  line-height: 1.35;
+}
+
+.dial {
+  position: relative;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 480px;
+  margin-inline: auto;
+}
+
+.dial svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dial-cara {
+  fill: var(--blanco);
+}
+
+.dial-marca {
+  stroke: var(--humo);
+  stroke-width: 1;
+}
+
+.dial-marca-mayor {
+  stroke: var(--tinta);
+  stroke-width: 2.5;
+}
+
+.dial-numero {
+  fill: var(--blanco);
+  font-size: 15px;
+  font-weight: 700;
+  text-anchor: middle;
+  dominant-baseline: middle;
+}
+
+.dial-aguja {
+  fill: var(--tinta);
+  transform-origin: 200px 204px;
+  animation: pesar 1.1s cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
+
+@keyframes pesar {
+  from {
+    transform: rotate(-88deg);
+  }
+}
+
+.dial-punto {
+  cursor: pointer;
+}
+
+.dial-punto circle {
+  stroke: var(--blanco);
+  stroke-width: 2;
+}
+
+.dial-punto.es-reciente {
+  fill: var(--carmin);
+}
+
+.dial-punto.es-proxima {
+  fill: var(--perejil);
+}
+
+.dial-punto .dial-toque {
+  fill: transparent;
+  stroke: none;
+}
+
+.dial-punto.fuera {
+  opacity: 0.2;
+  cursor: default;
+}
+
+.conteo {
+  position: absolute;
+  bottom: 2.2cqw;
+  width: 21cqw;
+  font-size: max(0.75rem, 3.1cqw);
+  font-weight: 600;
+  font-stretch: 84%;
+  line-height: 1.1;
+  text-align: center;
+  pointer-events: none;
+}
+
+.conteo strong {
+  display: block;
+  font-size: 11cqw;
+  font-weight: 900;
+  font-stretch: 84%;
+  line-height: 0.9;
+}
+
+.conteo span {
+  display: block;
+}
+
+.conteo-recientes {
+  right: 52.5%;
+  color: var(--carmin);
+}
+
+.conteo-proximas {
+  left: 52.5%;
+  color: var(--perejil);
+}
+
+.base {
+  background: var(--cartulina);
+  color: var(--tinta);
+}
+
+.base-interior {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 2px 24px;
+  padding-block: 10px;
+  font-size: 0.875rem;
+}
+
+.base-interior p:first-child {
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.base-interior strong {
+  font-size: 1.375rem;
+  font-weight: 900;
+}
+
+/* Filtros */
+
+.filtros {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.campo {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.campo > span,
+.estados legend {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--humo);
+}
+
+.campo-texto,
+.estados,
+.interruptores {
+  grid-column: 1 / -1;
+}
+
+.campo input,
+.campo select {
+  width: 100%;
+  min-width: 0;
+  height: 46px;
+  padding-inline: 12px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  text-overflow: ellipsis;
+}
+
+.campo input::placeholder {
+  color: var(--humo);
+  opacity: 1;
+}
+
+.estados {
+  display: grid;
+  grid-template-columns: 0.6fr 1.2fr 1.2fr;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.estados legend {
+  padding: 0 0 4px;
+}
+
+.estados label {
+  position: relative;
+  cursor: pointer;
+}
+
+.estados label + label {
+  margin-left: -1px;
+}
+
+.estados input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.estados span {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  min-height: 48px;
+  padding: 5px 4px;
+  border: 1px solid var(--borde);
+  background: var(--blanco);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  font-stretch: 88%;
+  line-height: 1.15;
+  text-align: center;
+}
+
+.estados label:first-of-type span {
+  border-radius: var(--radio) 0 0 var(--radio);
+}
+
+.estados label:last-of-type span {
+  border-radius: 0 var(--radio) var(--radio) 0;
+}
+
+.estados small {
+  font-size: 0.75rem;
+  font-weight: 400;
+}
+
+.estados input:checked + span {
+  position: relative;
+  border-color: var(--tinta);
+  background: var(--tinta);
+  color: var(--blanco);
+}
+
+.estados input:focus-visible + span {
+  position: relative;
+  outline: 3px solid var(--tinta);
+  outline-offset: 2px;
+}
+
+.interruptores {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 24px;
+}
+
+.interruptores label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 40px;
+  font-size: 0.9375rem;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.interruptores input {
+  appearance: none;
+  flex: none;
+  position: relative;
+  width: 40px;
+  height: 24px;
+  margin: 0;
+  border-radius: 12px;
+  background: #81747a;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.interruptores input::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--blanco);
+  transition: transform 0.15s;
+}
+
+.interruptores input:checked {
+  background: var(--perejil);
+}
+
+.interruptores input:checked::before {
+  transform: translateX(16px);
+}
+
+.aviso-ejemplos {
+  max-width: 70ch;
+  margin-top: 12px;
+  padding-left: 12px;
+  border-left: 4px solid var(--cartulina);
+  font-size: 0.875rem;
+}
+
+.total {
+  margin-top: 18px;
+  font-weight: 700;
+}
+
+/* Tarjetas */
+
+.lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+  gap: 16px;
+  margin-top: 8px;
+  padding-bottom: 48px;
+}
+
+.lista:focus,
+.tarjeta:focus {
+  outline: none;
+}
+
+.tarjeta {
+  --estado: var(--carmin);
+  display: flex;
+  flex-direction: column;
+  background: var(--blanco);
+  border-radius: var(--radio);
+  overflow: hidden;
+  scroll-margin: 16px;
+}
+
+.tarjeta.es-proxima {
+  --estado: var(--perejil);
+}
+
+.tarjeta.visitada {
+  --estado: #6d6066;
+}
+
+.tarjeta:focus {
+  box-shadow: 0 0 0 4px var(--estado);
+}
+
+.estado {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 16px 8px;
+  background: var(--estado);
+  color: var(--blanco);
+  font-size: 0.875rem;
+}
+
+.estado strong {
+  font-size: 1.4375rem;
+  font-weight: 800;
+  font-stretch: 80%;
+  line-height: 1.1;
+}
+
+.estado span {
+  flex: none;
+}
+
+.cuerpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 16px 8px;
+}
+
+.tarjeta h2 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.cadena {
+  font-size: 0.875rem;
+  color: var(--humo);
+}
+
+.lugar {
+  margin-top: 6px;
+  line-height: 1.35;
+}
+
+.lugar strong,
+.lugar span {
+  display: block;
+}
+
+.lugar strong {
+  font-weight: 700;
+}
+
+.cartulina {
+  padding: 11px 13px 10px;
+  background: var(--cartulina);
+}
+
+.cartulina-texto {
+  font-size: 1.125rem;
+  font-weight: 800;
+  font-stretch: 88%;
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+
+.cartulina-nota {
+  margin-top: 5px;
+  font-size: 0.8125rem;
+}
+
+.motivo {
+  color: var(--humo);
+  overflow-wrap: anywhere;
+}
+
+.acciones {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.boton {
+  display: inline-flex;
+  flex: 1 1 auto;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  padding: 8px 12px;
+  border: 2px solid var(--tinta);
+  border-radius: var(--radio);
+  background: var(--blanco);
+  color: var(--tinta);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  font-stretch: 92%;
+  line-height: 1.15;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.boton-lleno {
+  background: var(--tinta);
+  color: var(--blanco);
+}
+
+.boton:disabled {
+  border-color: var(--acero);
+  background: var(--acero);
+  color: var(--humo);
+  cursor: not-allowed;
+}
+
+.marcas {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: -6px 0 0 -8px;
+}
+
+.marca {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 44px;
+  padding: 0 8px;
+  border: 0;
+  border-radius: var(--radio);
+  background: none;
+  font-size: 0.9375rem;
+  cursor: pointer;
+}
+
+.marca svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.marca[aria-pressed="true"] {
+  font-weight: 700;
+}
+
+.marca-favorito[aria-pressed="true"] svg {
+  fill: var(--carmin);
+  stroke: var(--carmin);
+}
+
+.marca-visitado[aria-pressed="true"] svg {
+  stroke: var(--perejil);
+  stroke-width: 4;
+}
+
+.ejemplo {
+  margin-left: auto;
+  font-size: 0.8125rem;
+  color: var(--humo);
+}
+
+.aviso {
+  grid-column: 1 / -1;
+  padding: 32px 0;
+}
+
+.aviso h2 {
+  font-size: 1.25rem;
+}
+
+.aviso .boton {
+  margin-top: 16px;
+  padding-inline: 20px;
+}
+
+/* En el celular el campo y los botones se explican solos: la etiqueta queda
+   para lectores de pantalla y la primera tarjeta aparece antes. */
+@media (max-width: 819px) {
+  .campo-texto > span,
+  .estados legend {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}
+
+@media (hover: hover) {
+  .boton:not(:disabled):hover {
+    border-color: var(--carmin-hondo);
+    background: var(--carmin-hondo);
+    color: var(--blanco);
+  }
+
+  .marca:hover {
+    background: var(--acero);
+  }
+}
+
+@media (min-width: 820px) {
+  .ancho {
+    padding-inline: 32px;
+  }
+
+  .cabecera-interior {
+    grid-template-columns: 1fr minmax(0, 460px);
+    gap: 40px;
+    align-items: end;
+    padding-top: 22px;
+  }
+
+  .presentacion {
+    align-self: center;
+    padding-bottom: 22px;
+  }
+
+  .presentacion h1 {
+    max-width: 10ch;
+    font-size: clamp(2.75rem, 5.6vw, 4.25rem);
+    font-stretch: 118%;
+    line-height: 0.96;
+  }
+
+  .presentacion p {
+    margin-top: 14px;
+    font-size: 1.0625rem;
+  }
+
+  .filtros {
+    grid-template-columns: 1.3fr 1fr 1.2fr;
+    gap: 14px 16px;
+    margin-top: 24px;
+  }
+
+  .campo-texto {
+    grid-column: auto;
+  }
+
+  .estados {
+    grid-column: 1 / 3;
+  }
+
+  .interruptores {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1100px) {
+  .filtros {
+    grid-template-columns: 1.2fr 0.9fr 1.1fr 1.7fr;
+  }
+
+  .estados {
+    grid-column: auto;
+  }
+
+  .estados span {
+    min-height: 46px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before {
+    animation: none !important;
+    transition: none !important;
+  }
+}

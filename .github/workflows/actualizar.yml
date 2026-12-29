@@ -1,0 +1,81 @@
+name: Actualizar aperturas
+
+on:
+  schedule:
+    # 09:00 en Chile todo el año: 12:00 UTC en verano, 13:00 UTC en invierno.
+    - cron: '0 9 * * *'
+      timezone: 'America/Santiago'
+  workflow_dispatch: # botón "Run workflow"
+  push: # al subir cambios solo se publica, sin gastar créditos de Tavily
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: actualizar
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    if: github.event_name != 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+
+      - name: Buscar aperturas
+        id: buscar
+        run: node scripts/buscar_aperturas.js
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+
+      - name: Guardar cambios
+        env:
+          NUEVAS: ${{ steps.buscar.outputs.nuevas }}
+        run: |
+          if git diff --quiet -- data/aperturas.json; then
+            echo "Sin cambios."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/aperturas.json
+          git commit -m "Datos: ${NUEVAS:-0} aperturas nuevas"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
+  publicar:
+    needs: buscar
+    # Corre después de buscar o, en un push, cuando buscar se omite.
+    if: ${{ !cancelled() && needs.buscar.result != 'failure' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.publicar.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main # incluye el commit que acaba de hacer "buscar"
+      - name: Juntar los archivos de la web
+        run: |
+          mkdir _sitio
+          cp -r index.html styles.css app.js js data _sitio/
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _sitio
+      - id: publicar
+        uses: actions/deploy-pages@v5

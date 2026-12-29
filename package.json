@@ -1,0 +1,12 @@
+{
+  "name": "radar-carnicero-santiago",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aperturas recientes y próximas de carnicerías en la Región Metropolitana de Santiago.",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "buscar": "node scripts/buscar_aperturas.js",
+    "test": "node --test"
+  }
+}
