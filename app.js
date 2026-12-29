@@ -70,7 +70,7 @@ function avisoVacio(filtros) {
   }
   return aviso(
     'No hay aperturas dentro de los 30 días',
-    'La búsqueda automática corre todos los días a las 09:00. Cuando encuentre una apertura, aparecerá aquí.',
+    'La búsqueda automática corre todos los días cerca de las 09:00. Cuando encuentre una apertura, aparecerá aquí.',
   );
 }
 

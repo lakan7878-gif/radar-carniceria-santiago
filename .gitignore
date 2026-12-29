@@ -1,4 +1,5 @@
 node_modules/
 .env
+registro-precios.txt
 .DS_Store
 Thumbs.db

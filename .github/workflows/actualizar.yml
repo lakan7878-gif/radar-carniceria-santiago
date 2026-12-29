@@ -2,8 +2,8 @@ name: Actualizar aperturas
 
 on:
   schedule:
-    # 09:00 en Chile todo el año: 12:00 UTC en verano, 13:00 UTC en invierno.
-    - cron: '0 9 * * *'
+    # 08:47 en Chile todo el año. GitHub atrasa o salta las corridas en punto, por la alta demanda.
+    - cron: '47 8 * * *'
       timezone: 'America/Santiago'
   workflow_dispatch: # botón "Run workflow"
   push: # al subir cambios solo se publica, sin gastar créditos de Tavily
@@ -80,6 +80,11 @@ jobs:
         run: |
           mkdir _sitio
           cp -r index.html styles.css app.js js data _sitio/
+          # El navegador guarda los archivos 10 minutos. Con la versión en cada dirección
+          # no puede mezclar la página nueva con código viejo.
+          v=$(cat index.html styles.css app.js js/*.js | sha1sum | cut -c1-8)
+          sed -i -E "s#(from '\./[^']+\.js)'#\1?v=$v'#" _sitio/app.js _sitio/js/*.js
+          sed -i -E "s#(href=\"styles\.css|src=\"app\.js)\"#\1?v=$v\"#" _sitio/index.html
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:

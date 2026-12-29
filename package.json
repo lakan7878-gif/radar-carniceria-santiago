@@ -8,6 +8,7 @@
   "scripts": {
     "buscar": "node scripts/buscar_aperturas.js",
     "precios": "node scripts/buscar_precios.js",
+    "precios:subir": "node scripts/subir_precios.js",
     "test": "node --test"
   }
 }

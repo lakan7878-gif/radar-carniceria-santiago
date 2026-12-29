@@ -188,7 +188,7 @@ export async function cargarPrecios() {
     pintarOfertas(precios, elegidos);
     const tiendas = [...new Set(precios.map((p) => p.tienda))].sort((a, b) => a.localeCompare(b, 'es'));
     if (tiendas.length === 0) {
-      $('precios-resumen').textContent = 'No hay precios de los últimos 7 días. Se vuelven a leer todos los días a las 09:00.';
+      $('precios-resumen').textContent = 'No hay precios de los últimos 7 días. Se vuelven a leer todos los días cerca de las 09:00.';
       $('cortes').hidden = true;
       $('precios-resultado').replaceChildren();
       $('precios-nota').replaceChildren();

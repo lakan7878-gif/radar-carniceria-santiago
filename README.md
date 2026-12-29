@@ -1,6 +1,6 @@
 # Radar Carnicero Santiago
 
-Muestra las carnicerías de la Región Metropolitana que abrieron en los últimos 30 días o abrirán en los próximos 30, con sus ofertas de inauguración. También destaca las súper ofertas de carne del día y compara el precio por kilo de cada corte en 18 tiendas. Se actualiza sola todos los días a las 09:00 y funciona gratis con GitHub Pages, GitHub Actions y el plan gratuito de Tavily.
+Muestra las carnicerías de la Región Metropolitana que abrieron en los últimos 30 días o abrirán en los próximos 30, con sus ofertas de inauguración. También destaca las súper ofertas de carne del día y compara el precio por kilo de cada corte en 18 tiendas. Se actualiza sola todos los días cerca de las 09:00 y funciona gratis con GitHub Pages, GitHub Actions y el plan gratuito de Tavily.
 
 > `data/aperturas.json` trae 8 locales **inventados** para probar la página. Se borran solos en la primera búsqueda automática.
 
@@ -77,11 +77,29 @@ El filtro puede equivocarse: abre la publicación antes de cruzar la ciudad.
 
 **Súper ofertas:** un corte aparece solo si su tienda lo rebajó al menos 10%, es el precio más bajo de todos y cuesta al menos 20% menos que el precio típico (la mediana) de las otras tiendas. Así no se cuela un "antes" inflado. Se comparan mínimo 5 tiendas, con precios de hasta 2 días y sin contar mayoristas. Los porcentajes están en `js/comparar.js` (`MENOS_QUE_LAS_DEMAS` y `REBAJA_MINIMA`).
 
-Si una tienda cambia su página, su lector puede dejar de funcionar. En Actions aparece como "Tiendas sin leer". Para actualizar los precios desde tu computador:
+Si una tienda cambia su página, su lector puede dejar de funcionar. En Actions aparece como "Tiendas sin leer".
+
+### Lectura diaria desde el computador
+
+Varias tiendas (Líder, Santacarne, Andrés, La Carne y otras) no le responden a GitHub, pero sí a una conexión normal. Por eso una tarea de Windows, "Radar Carnicero - precios", corre `scripts/subir_precios.js` todos los días a las 09:30: lee las 18 tiendas y sube `data/precios.json`. Si el computador está apagado, corre al volver a encenderlo. El resultado de cada día queda en `registro-precios.txt`, que no se sube.
+
+Para hacerlo a mano:
 
 ```powershell
-npm run precios
+npm run precios:subir
 ```
+
+Para pausar la tarea, y para reanudarla:
+
+```powershell
+Disable-ScheduledTask -TaskName "Radar Carnicero - precios"
+```
+
+```powershell
+Enable-ScheduledTask -TaskName "Radar Carnicero - precios"
+```
+
+Si mueves esta carpeta, la tarea deja de encontrar el programa y hay que crearla de nuevo.
 
 ## Ajustes frecuentes
 
@@ -102,6 +120,7 @@ data/precios.json                Precios por kilo que muestra la página
 scripts/buscar_aperturas.js      Consulta Tavily y actualiza los datos
 scripts/filtro.js                Reglas, puntaje y duplicados
 scripts/buscar_precios.js        Lee las tiendas y actualiza los precios
+scripts/subir_precios.js         Lee desde el computador y sube los precios
 scripts/tiendas.js               Tiendas y cómo se lee cada una
 scripts/precio_kilo.js           Reconoce el corte y calcula el precio por kilo
 tests/                           Pruebas

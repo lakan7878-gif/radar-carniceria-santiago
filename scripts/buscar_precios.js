@@ -1,15 +1,16 @@
 // Lee los precios publicados por las tiendas de scripts/tiendas.js, los lleva a
 // precio por kilo y actualiza data/precios.json. No usa Tavily ni gasta créditos.
 //
-//   node scripts/buscar_precios.js
+//   node scripts/buscar_precios.js [otro/precios.json]
 
 import { readFile, rename, writeFile } from 'node:fs/promises';
+import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { diasEntre, esFechaISO, hoyEnSantiago } from '../js/fechas.js';
 import { crearRegistros, quitarDudosos } from './precio_kilo.js';
 import { TIENDAS } from './tiendas.js';
 
-const ARCHIVO = new URL('../data/precios.json', import.meta.url);
+const ARCHIVO = process.argv[2] ? pathToFileURL(resolve(process.argv[2])) : new URL('../data/precios.json', import.meta.url);
 
 /** Si una tienda no responde, su último precio se muestra hasta estos días. */
 export const DIAS_DE_RESPALDO = 7;
