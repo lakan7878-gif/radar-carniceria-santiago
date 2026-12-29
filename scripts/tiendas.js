@@ -1,6 +1,6 @@
 // Tiendas que se comparan y cómo se lee cada una. Solo páginas públicas que
-// aceptan lectura automática: las que la bloquean (Líder, Unimarc, Tottus y
-// otras) quedan fuera a propósito.
+// aceptan lectura automática: las que la bloquean (Tottus y otras) quedan fuera
+// a propósito.
 
 import { pesos } from './precio_kilo.js';
 
@@ -72,6 +72,57 @@ export function leerCencosud(cuerpo, { base, categorias }) {
     });
   }
   return productos;
+}
+
+/** Unimarc y Líder traen los productos en un JSON dentro de la página. */
+function datosDePagina(cuerpo) {
+  const json = /<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/.exec(cuerpo)?.[1];
+  if (!json) throw new Error('la página ya no trae los productos');
+  return JSON.parse(json).props.pageProps;
+}
+
+const NOTAS_UNIMARC = { 'Club Unimarc': 'Precio del Club Unimarc', 'Exclusivo .cl': 'Precio solo por internet' };
+
+/** Unimarc. Usa el precio de una unidad y sin exigir medio de pago. */
+export function leerUnimarc(cuerpo, { base }) {
+  return datosDePagina(cuerpo).dehydratedState.queries
+    .flatMap((q) => q.state.data?.availableProducts ?? [])
+    .flatMap((p) => {
+      const { price, ppum, ppumListPrice, inOffer, availableQuantity } = p.sellers?.[0] ?? {};
+      const porKilo = /x kg$/i.test(ppum ?? '') ? pesos(ppum) : null;
+      if (!porKilo || !price) return [];
+      return [{
+        nombre: textoPlano(p.name),
+        categorias: p.categorySlug,
+        precioKilo: porKilo,
+        antesKilo: inOffer ? pesos(ppumListPrice) : null,
+        kilos: price / porKilo,
+        nota: inOffer ? NOTAS_UNIMARC[p.priceDetail?.promotionalTag?.text] : null,
+        disponible: availableQuantity > 0,
+        url: `${base}/product/${p.detailUrl.split('/')[1]}`,
+      }];
+    });
+}
+
+/** Líder, sin los vendedores externos de su web. Si no da el kilo exacto ("$16/Gramo"), se calcula con el peso del nombre. */
+export function leerLider(cuerpo, { base, categorias }) {
+  return datosDePagina(cuerpo).initialData.searchResult.itemStacks
+    .flatMap((grupo) => grupo.items)
+    .filter((p) => p.priceInfo?.linePrice && p.sellerType === 'INTERNAL' && p.departmentName === 'MEAT')
+    .map((p) => {
+      const precio = pesos(p.priceInfo.linePrice);
+      const antes = pesos(p.priceInfo.wasPrice);
+      const porKilo = /\/kg$/i.test(p.priceInfo.unitPrice ?? '') ? pesos(p.priceInfo.unitPrice) : null;
+      return {
+        nombre: textoPlano(p.name),
+        categorias,
+        ...(porKilo
+          ? { precioKilo: porKilo, antesKilo: antes && (antes / precio) * porKilo, kilos: precio / porKilo }
+          : { precio, antes }),
+        disponible: p.availabilityStatusV2?.value === 'IN_STOCK',
+        url: new URL(p.canonicalUrl.split('?')[0], base).href,
+      };
+    });
 }
 
 /** El Carnicero (Jumpseller). */
@@ -170,6 +221,11 @@ const woo = (base, extra = {}) => ({
   ...extra,
 });
 
+const paginar = (base, secciones) =>
+  secciones.flatMap(([ruta, cuantas, categorias]) =>
+    Array.from({ length: cuantas }, (_, i) => ({ url: `${base}${ruta}${i ? `?page=${i + 1}` : ''}`, categorias })),
+  );
+
 export const TIENDAS = [
   {
     id: 'dona-carne', nombre: 'Doña Carne', tipo: 'carniceria', url: 'https://ventasonline.xn--doacarne-e3a.cl',
@@ -228,5 +284,19 @@ export const TIENDAS = [
       { url: 'https://www.santaisabel.cl/carnes-y-pescados/vacuno', categorias: 'vacuno' },
       { url: 'https://www.santaisabel.cl/carnes-y-pescados/cerdo', categorias: 'cerdo' },
     ],
+  },
+  {
+    id: 'unimarc', nombre: 'Unimarc', tipo: 'supermercado', url: 'https://www.unimarc.cl',
+    leer: leerUnimarc,
+    paginas: paginar('https://www.unimarc.cl/category/carnes', [['/vacuno', 4], ['/cerdo', 2]]),
+  },
+  {
+    id: 'lider', nombre: 'Líder', tipo: 'supermercado', url: 'https://www.lider.cl',
+    leer: leerLider,
+    // Vacuno tiene más páginas, pero las siguientes casi no traen cortes nuevos con stock.
+    paginas: paginar('https://www.lider.cl/browse/carnes-y-congelados', [
+      ['/vacuno/8652133_29265944', 3, 'vacuno'],
+      ['/cerdos/8652133_97025819', 3, 'cerdo'],
+    ]),
   },
 ];

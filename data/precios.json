@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-29T01:31:52.455Z",
+  "ultima_actualizacion": "2026-12-29T13:51:26.939Z",
   "tiendas": [
     {
       "id": "dona-carne",
@@ -112,9 +112,49 @@
       "tipo": "supermercado",
       "url": "https://www.santaisabel.cl",
       "nota": null
+    },
+    {
+      "id": "unimarc",
+      "nombre": "Unimarc",
+      "tipo": "supermercado",
+      "url": "https://www.unimarc.cl",
+      "nota": null
+    },
+    {
+      "id": "lider",
+      "nombre": "Líder",
+      "tipo": "supermercado",
+      "url": "https://www.lider.cl",
+      "nota": null
     }
   ],
   "precios": [
+    {
+      "corte": "abastero",
+      "tienda": "santa-isabel",
+      "producto": "Abastero al Vacío 1.5 kg aprox.",
+      "precio_kilo": 8690,
+      "antes_kilo": 9190,
+      "kilos": 1.5,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.santaisabel.cl/abastero-cat-v-5/p",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "abastero",
+      "tienda": "unimarc",
+      "producto": "Abastero vacuno Importado al vacío 1.5 Kg",
+      "precio_kilo": 8690,
+      "antes_kilo": 10790,
+      "kilos": 1.5,
+      "formato": null,
+      "nota": "Precio del Club Unimarc",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/abastero-vacuno-vacio-kg",
+      "visto_el": "2026-12-29"
+    },
     {
       "corte": "abastero",
       "tienda": "jumbo",
@@ -123,21 +163,10 @@
       "antes_kilo": null,
       "kilos": 1.7,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/abastero-cat-v/p",
-      "visto_el": "2026-12-28"
-    },
-    {
-      "corte": "abastero",
-      "tienda": "santa-isabel",
-      "producto": "Abastero al Vacío 1.5 kg aprox.",
-      "precio_kilo": 9190,
-      "antes_kilo": null,
-      "kilos": 1.5,
-      "formato": null,
-      "mayorista": false,
-      "url": "https://www.santaisabel.cl/abastero-cat-v-5/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "abastero",
@@ -147,9 +176,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/abastero/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "abastero",
@@ -159,9 +189,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/abastero-importado-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "abastero",
@@ -171,9 +202,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/abastero-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "abastero",
@@ -183,9 +215,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/abastero-importado/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "abastero",
@@ -195,9 +228,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/carnes-para-la-parrilla/products/abastero",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "abastero",
@@ -207,9 +241,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/abastero-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "abastero",
@@ -219,9 +254,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/abastero-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "abastero",
@@ -231,9 +267,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/abastero/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "abastero",
@@ -243,9 +280,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/abastero",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "abastero",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Abastero 1,6 kg",
+      "precio_kilo": 18990,
+      "antes_kilo": null,
+      "kilos": 1.6,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Abastero-1-6-kg/00360025142000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-carnicero",
@@ -255,9 +306,36 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/asado-carnicero/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "asado-carnicero",
+      "tienda": "santa-isabel",
+      "producto": "Asado del Carnicero al Vacío 1.5 kg aprox.",
+      "precio_kilo": 8690,
+      "antes_kilo": 10990,
+      "kilos": 1.5,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.santaisabel.cl/asado-del-carnicero-cat-v-6/p",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "asado-carnicero",
+      "tienda": "unimarc",
+      "producto": "Asado carnicero vacuno Importado al vacío 2.8 Kg",
+      "precio_kilo": 8690,
+      "antes_kilo": 10790,
+      "kilos": 2.8,
+      "formato": null,
+      "nota": "Precio del Club Unimarc",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/asado-carnicero-vacuno-vacio-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-carnicero",
@@ -267,9 +345,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/carnicero/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-carnicero",
@@ -279,9 +358,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/asado-carnicero/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-carnicero",
@@ -291,9 +371,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/asado-canicero",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-carnicero",
@@ -303,21 +384,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/asado-carnicero-importado-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-carnicero",
-      "tienda": "santa-isabel",
-      "producto": "Asado del Carnicero al Vacío 1.5 kg aprox.",
-      "precio_kilo": 10990,
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Asado Carnicero 1,4 kg",
+      "precio_kilo": 10790,
       "antes_kilo": null,
-      "kilos": 1.5,
+      "kilos": 1.4,
       "formato": null,
+      "nota": null,
       "mayorista": false,
-      "url": "https://www.santaisabel.cl/asado-del-carnicero-cat-v-6/p",
-      "visto_el": "2026-12-28"
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Asado-Carnicero-1-4-kg/00360878470000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-carnicero",
@@ -327,9 +410,10 @@
       "antes_kilo": null,
       "kilos": 1.3,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/asado-del-carnicero-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-carnicero",
@@ -339,9 +423,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/asado-carnicero/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-carnicero",
@@ -351,9 +436,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/asado-carnicero",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-carnicero",
@@ -363,9 +449,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/asado-carnicero-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-tira",
@@ -375,9 +462,10 @@
       "antes_kilo": null,
       "kilos": 2,
       "formato": "desde 2 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/asado-de-tira/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-tira",
@@ -387,9 +475,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/asado-tira-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-tira",
@@ -399,9 +488,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/asado-de-tira-ventana/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-tira",
@@ -411,9 +501,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/asado-de-tira/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "asado-tira",
+      "tienda": "unimarc",
+      "producto": "Asado de tira Fundo Sur congelado bolsa 1 Kg",
+      "precio_kilo": 12990,
+      "antes_kilo": null,
+      "kilos": 1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/asado-de-tira-cong-fundo-sur-1-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-tira",
@@ -423,9 +527,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/asado-de-tira-2/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-tira",
@@ -435,9 +540,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/asado-de-tira-1-kg/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-tira",
@@ -447,9 +553,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/asado-de-tira-nacional/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-tira",
@@ -459,9 +566,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/asado-de-tira-v-1kg-cuisine-and-co-nbe-mp-1930362/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-tira",
@@ -471,9 +579,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/asado-tira/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "asado-tira",
+      "tienda": "lider",
+      "producto": "V ASADO DE TIRA 4 CM NACIONAL MOLLENDO",
+      "precio_kilo": 20990,
+      "antes_kilo": null,
+      "kilos": 1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/V-ASADO-DE-TIRA-4-CM-NACIONAL-MOLLENDO/00209507000000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asado-tira",
@@ -483,9 +605,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/asado-de-tira-banderita",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -495,9 +618,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/asiento/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -507,9 +631,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/asiento/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -519,9 +644,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/asiento-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -531,9 +657,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/asiento/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -543,9 +670,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/asiento-importado-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -555,9 +683,10 @@
       "antes_kilo": null,
       "kilos": 2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/asiento-v-2/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -567,9 +696,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/carnes-para-la-parrilla/products/asiento",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -579,9 +709,36 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/asiento/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "asiento",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Asiento 1.6 kg",
+      "precio_kilo": 15790,
+      "antes_kilo": null,
+      "kilos": 1.6,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Asiento-1-6-kg/00360881586000",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "asiento",
+      "tienda": "unimarc",
+      "producto": "Asiento vacuno al vacío 1.4 Kg",
+      "precio_kilo": 15890,
+      "antes_kilo": null,
+      "kilos": 1.4,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/asiento-vacuno-porc-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -591,9 +748,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/asiento-nacional/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -603,9 +761,10 @@
       "antes_kilo": null,
       "kilos": 1.5,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/asiento-cat-v-11/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -615,9 +774,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/asiento/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -627,9 +787,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/asiento-primer-corte/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -639,9 +800,10 @@
       "antes_kilo": null,
       "kilos": 1.3,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/asiento-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -651,9 +813,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/asiento-vacuno/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -663,9 +826,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/asiento",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "asiento",
@@ -675,9 +839,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/asiento-a-punto",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "choclillo",
+      "tienda": "unimarc",
+      "producto": "Choclillo vacuno Friboi Black Angus al vacío 1.6 Kg",
+      "precio_kilo": 8990,
+      "antes_kilo": 16190,
+      "kilos": 1.6,
+      "formato": null,
+      "nota": "Precio solo por internet",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/choclillo-friboi-black-vacio-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "choclillo",
@@ -687,9 +865,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/choclillo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "choclillo",
@@ -699,9 +878,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/choclillo-a-punto-1-2-kg-aprox",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "choclillo",
@@ -711,9 +891,23 @@
       "antes_kilo": null,
       "kilos": 1.1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/choclillo-cat-v-14/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "choclillo",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Choclillo 1.2 kg",
+      "precio_kilo": 11490,
+      "antes_kilo": null,
+      "kilos": 1.2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Choclillo-1-2-kg/00209680000000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "choclillo",
@@ -723,9 +917,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/choclillo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "choclillo",
@@ -735,9 +930,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/choclillo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "choclillo",
@@ -747,9 +943,10 @@
       "antes_kilo": null,
       "kilos": 1.1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/choclillo-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "choclillo",
@@ -759,9 +956,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/choclillo-importado-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "choclillo",
@@ -771,9 +969,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/choclillo-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "choclillo",
@@ -783,9 +982,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/choclillo-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "choclillo",
@@ -795,9 +995,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/choclillo",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -807,9 +1008,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/chuleta-centro-caja-25-kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -819,9 +1021,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/chuleta-centro/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -831,9 +1034,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.carnesescudero.cl",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -843,9 +1047,10 @@
       "antes_kilo": null,
       "kilos": 3,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/cajachuletacentro3kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -855,9 +1060,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/chuleta-centro/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -867,9 +1073,10 @@
       "antes_kilo": null,
       "kilos": 5,
       "formato": null,
+      "nota": null,
       "mayorista": true,
       "url": "https://www.elcarnicero.cl/chuleta-centro-porcionada-caja-5-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -879,9 +1086,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/chuleta-centro/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -891,9 +1099,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/cerdo/products/chuleta-centro",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -903,9 +1112,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/chuleta-centro/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -915,9 +1125,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/chuleta-centro/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -927,9 +1138,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/chuleta-centro/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -939,9 +1151,10 @@
       "antes_kilo": 9320,
       "kilos": 0.75,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/chuleta-centro-750-g-1712073/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -951,9 +1164,23 @@
       "antes_kilo": null,
       "kilos": 0.5,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/p-chuleta-centro-porcionada-interfoliada",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "chuleta-centro",
+      "tienda": "unimarc",
+      "producto": "Chuleta centro de cerdo Super Cerdo granel 1.4 Kg",
+      "precio_kilo": 5890,
+      "antes_kilo": null,
+      "kilos": 1.4,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/chuleta-cent-porc-super-cerdo-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -963,9 +1190,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/chuleta-centro/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "chuleta-centro",
+      "tienda": "lider",
+      "producto": "Chuleta centro de cerdo 200 g",
+      "precio_kilo": 6450,
+      "antes_kilo": 8950,
+      "kilos": 0.2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Chuleta-centro-de-cerdo-200-g/00780190900283",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -975,9 +1216,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/chuleta-centro-1-kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-centro",
@@ -987,9 +1229,10 @@
       "antes_kilo": null,
       "kilos": 0.75,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/chuleta-centro-iqf-750-gr-2/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -999,9 +1242,10 @@
       "antes_kilo": null,
       "kilos": 25,
       "formato": "caja de 25 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/chuleta-vetada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -1011,9 +1255,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/chuleta-vetada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -1023,9 +1268,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/cajachuleta1kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -1035,9 +1281,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/chuleta-vetada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -1047,9 +1294,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/chuleta-vetada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -1059,9 +1307,10 @@
       "antes_kilo": null,
       "kilos": 1.06,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/chuleta-vetada-of/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -1071,9 +1320,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/cerdo/products/chuleta-vetada",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -1083,9 +1333,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/chuleta-vetada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -1095,9 +1346,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/chuleta-vet-cerdo-porc-super-kg-2/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "chuleta-vetada",
+      "tienda": "unimarc",
+      "producto": "Chuleta vetada Super Cerdo porcionado al vacío 1.4 Kg",
+      "precio_kilo": 5790,
+      "antes_kilo": null,
+      "kilos": 1.4,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/chuleta-vetada-porcionada-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -1107,9 +1372,23 @@
       "antes_kilo": null,
       "kilos": 0.5,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/chuleta-vetada-porcionada",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "chuleta-vetada",
+      "tienda": "lider",
+      "producto": "Chuleta vetada de cerdo 200 g",
+      "precio_kilo": 6450,
+      "antes_kilo": 8950,
+      "kilos": 0.2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Chuleta-vetada-de-cerdo-200-g/00780190900284",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "chuleta-vetada",
@@ -1119,9 +1398,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/chuleta-vetada-cerdo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1131,9 +1411,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/costillar-con-panceta/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1143,9 +1424,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/costillar-de-cerdo-con-panceta/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "costillar-cerdo",
+      "tienda": "unimarc",
+      "producto": "Costillar cerdo Seara entero envasado 3 Kg",
+      "precio_kilo": 5590,
+      "antes_kilo": 7690,
+      "kilos": 3,
+      "formato": null,
+      "nota": "Precio del Club Unimarc",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/costillar-entero-env-seara-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1155,9 +1450,23 @@
       "antes_kilo": 7990,
       "kilos": 2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/carne-cerdo-costillar-farmers-kg-2043250-kg/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "costillar-cerdo",
+      "tienda": "lider",
+      "producto": "Costillar de Cerdo Congelado 2,5 Kg",
+      "precio_kilo": 5790,
+      "antes_kilo": 7690,
+      "kilos": 2.5,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Costillar-de-Cerdo-Congelado-2-5-Kg/00209148000000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1167,9 +1476,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/costillar-de-cerdo-con-panceta/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1179,9 +1489,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/costillar-americano-cerdo-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1191,9 +1502,10 @@
       "antes_kilo": null,
       "kilos": 1.75,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/costillar-cerdo-congelado-kg/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1203,9 +1515,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.carnesescudero.cl",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1215,9 +1528,10 @@
       "antes_kilo": 9998,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/ofertas/products/costillar-de-cerdo",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1227,9 +1541,10 @@
       "antes_kilo": 8590,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/costillar-de-cerdo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1239,9 +1554,10 @@
       "antes_kilo": null,
       "kilos": 2,
       "formato": "desde 2 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/costillar-de-cerdo-sin-malaya/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1251,9 +1567,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/costillar/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1263,9 +1580,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/costillar-nacional/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1275,9 +1593,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/costillar/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "costillar-cerdo",
@@ -1287,9 +1606,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/costillar-cerdo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "entrana",
@@ -1299,9 +1619,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/entrana-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "entrana",
@@ -1311,9 +1632,23 @@
       "antes_kilo": 18990,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/entrana/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "entrana",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Entraña 1 kg",
+      "precio_kilo": 17790,
+      "antes_kilo": null,
+      "kilos": 1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Entra-a-1-kg/00360245494000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "entrana",
@@ -1323,9 +1658,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/entrana-importada-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "entrana",
+      "tienda": "unimarc",
+      "producto": "Entraña vacuno Importado al vacío 1.8 Kg",
+      "precio_kilo": 18990,
+      "antes_kilo": null,
+      "kilos": 1.8,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/entrana-vacuno-vacio-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "entrana",
@@ -1335,9 +1684,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/entrana/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "entrana",
@@ -1347,9 +1697,10 @@
       "antes_kilo": null,
       "kilos": 0.8,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/entrana-importado/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "entrana",
@@ -1359,9 +1710,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/entrana-v-paraguaya/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "entrana",
@@ -1371,21 +1723,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/entrana-a-punto",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
-      "corte": "entrana",
-      "tienda": "jumbo",
-      "producto": "Entraña Prime Americana Brandt Al Vacío",
-      "precio_kilo": 43990,
+      "corte": "filete",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Filete 2 kg",
+      "precio_kilo": 18490,
       "antes_kilo": null,
-      "kilos": 0.8,
+      "kilos": 2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
-      "url": "https://www.jumbo.cl/entrana-prime-eeuu-brandt-v-kg-1953744-kg/p",
-      "visto_el": "2026-12-28"
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Filete-2-kg/00360857246000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "filete",
@@ -1395,9 +1749,23 @@
       "antes_kilo": null,
       "kilos": 2.7,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/filete-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "filete",
+      "tienda": "unimarc",
+      "producto": "Filete vacuno Importado al vacío 2.1 Kg",
+      "precio_kilo": 19890,
+      "antes_kilo": null,
+      "kilos": 2.1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/filete-vacuno-vacio-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "filete",
@@ -1407,9 +1775,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/filete-vacuno/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "filete",
@@ -1419,9 +1788,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/filete/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "filete",
@@ -1431,9 +1801,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/filete-importado-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "filete",
@@ -1443,9 +1814,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/filete-sin-cordon/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "filete",
@@ -1455,9 +1827,10 @@
       "antes_kilo": null,
       "kilos": 2.2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/filete-nacional-entero/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "filete",
@@ -1467,9 +1840,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/filete-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "filete",
@@ -1479,9 +1853,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/filete/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "filete",
@@ -1491,9 +1866,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/filete-a-punto",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "ganso",
+      "tienda": "unimarc",
+      "producto": "Ganso vacuno Friboi Black Angus al vacío 1.9 Kg",
+      "precio_kilo": 8990,
+      "antes_kilo": 14790,
+      "kilos": 1.9,
+      "formato": null,
+      "nota": "Precio solo por internet",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/ganso-friboi-black-vacio-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "ganso",
@@ -1503,9 +1892,23 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/ganso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "ganso",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Ganso 1,2 kg",
+      "precio_kilo": 10190,
+      "antes_kilo": null,
+      "kilos": 1.2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Ganso-1-2-kg/00360445771000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "ganso",
@@ -1515,9 +1918,10 @@
       "antes_kilo": null,
       "kilos": 1.6,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/ganso-cat-v-15/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "ganso",
@@ -1527,9 +1931,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/ganso-importado-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "ganso",
@@ -1539,9 +1944,10 @@
       "antes_kilo": null,
       "kilos": 1.6,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/ganso-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "ganso",
@@ -1551,9 +1957,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/ganso-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "ganso",
@@ -1563,9 +1970,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/ganso",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "ganso",
@@ -1575,21 +1983,49 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/ganso-kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "huachalomo",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Huachalomo, 1,5 kg",
+      "precio_kilo": 8690,
+      "antes_kilo": 10790,
+      "kilos": 1.5,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Huachalomo-1-5-kg/00360055772000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
       "tienda": "santa-isabel",
       "producto": "Huachalomo al Vacío 1.5 kg aprox.",
-      "precio_kilo": 8990,
-      "antes_kilo": null,
+      "precio_kilo": 8690,
+      "antes_kilo": 8990,
       "kilos": 1.5,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/huachalomo-cat-v-14/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "huachalomo",
+      "tienda": "unimarc",
+      "producto": "Huachalomo vacuno categoría V al vacío 1.5 Kg",
+      "precio_kilo": 8690,
+      "antes_kilo": 10790,
+      "kilos": 1.5,
+      "formato": null,
+      "nota": "Precio del Club Unimarc",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/huachalomo-vacuno-porc-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1599,9 +2035,10 @@
       "antes_kilo": null,
       "kilos": 1.4,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/huachalomo-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1611,9 +2048,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/huachalomo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1623,9 +2061,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/huachalomo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1635,9 +2074,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/huachalomo-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1647,9 +2087,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/huachalomo-a-punto-1-kg-aprox",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1659,9 +2100,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/huachalomo-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1671,9 +2113,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/huachalomo-importado-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1683,9 +2126,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/huachalomo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1695,9 +2139,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/huachalomo-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1707,9 +2152,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/carnes-para-la-parrilla/products/huachalomo",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1719,9 +2165,10 @@
       "antes_kilo": null,
       "kilos": 2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/huachalomo-v-pieza-entera/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1731,9 +2178,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/huachalomo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "huachalomo",
@@ -1743,9 +2191,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/huachalomo",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-centro",
@@ -1755,9 +2204,23 @@
       "antes_kilo": 6998,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/cerdo/products/lomo-centro-cerdo",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "lomo-centro",
+      "tienda": "lider",
+      "producto": "Medallones de Cerdo Lomo Centro 750 g",
+      "precio_kilo": 5320,
+      "antes_kilo": 8653,
+      "kilos": 0.75,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Medallones-de-Cerdo-Lomo-Centro-750-g/00780961171478",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-centro",
@@ -1767,9 +2230,10 @@
       "antes_kilo": null,
       "kilos": 3,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/caja-lomo-centro-3-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-centro",
@@ -1779,9 +2243,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/lomo-centro/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-centro",
@@ -1791,21 +2256,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/lomo-centro/",
-      "visto_el": "2026-12-28"
-    },
-    {
-      "corte": "lomo-centro",
-      "tienda": "jumbo",
-      "producto": "Lomo Centro Medallon Cerdo Super Cerdo 800 g",
-      "precio_kilo": 6863,
-      "antes_kilo": 10113,
-      "kilos": 0.8,
-      "formato": null,
-      "mayorista": false,
-      "url": "https://www.jumbo.cl/lomo-super-cerdo-centro-medallon-800-g/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-centro",
@@ -1815,9 +2269,23 @@
       "antes_kilo": null,
       "kilos": 2.2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/lomo-centro-eeuu-congelado-kg/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "lomo-centro",
+      "tienda": "jumbo",
+      "producto": "Lomo Centro de Cerdo Super Cerdo 800 g",
+      "precio_kilo": 7488,
+      "antes_kilo": 9738,
+      "kilos": 0.8,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.jumbo.cl/lomo-centro-cerdo-super-vc-display-800gr/p",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-centro",
@@ -1827,9 +2295,10 @@
       "antes_kilo": null,
       "kilos": 0.5,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/churrasco-de-lomo-centro",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-centro",
@@ -1839,9 +2308,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/lomo-centro/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "lomo-centro",
+      "tienda": "unimarc",
+      "producto": "Medallón lomo centro de cerdo Super Cerdo bandeja 800 g",
+      "precio_kilo": 8738,
+      "antes_kilo": 10113,
+      "kilos": 0.8,
+      "formato": null,
+      "nota": "Precio del Club Unimarc",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/medallon-lomo-centro-super-cerdo-800gr",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1851,9 +2334,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/lomo-liso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1863,9 +2347,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/lomo-liso",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1875,9 +2360,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/lomo-liso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1887,9 +2373,10 @@
       "antes_kilo": 16490,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/lomo-liso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1899,9 +2386,10 @@
       "antes_kilo": 18490,
       "kilos": 1.7,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/lomoliso-envasado-12kgaprox/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1911,9 +2399,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/bistec-lomo-liso-importado/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1923,9 +2412,23 @@
       "antes_kilo": 17698,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/ofertas/products/lomo-liso",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "lomo-liso",
+      "tienda": "unimarc",
+      "producto": "Lomo liso vacuno al vacío 1.9 Kg",
+      "precio_kilo": 16390,
+      "antes_kilo": null,
+      "kilos": 1.9,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/lomo-liso-vac-porcion-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1935,9 +2438,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/lomo-liso-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1947,9 +2451,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/lomo-liso-importado-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1959,9 +2464,23 @@
       "antes_kilo": null,
       "kilos": 2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/lomo-liso-v-2/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "lomo-liso",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Lomo Liso 1,6 kg",
+      "precio_kilo": 17390,
+      "antes_kilo": null,
+      "kilos": 1.6,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Lomo-Liso-1-6-kg/00360857253000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1971,9 +2490,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/lomo-liso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1983,9 +2503,10 @@
       "antes_kilo": null,
       "kilos": 1.3,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/lomoliso-envasado-12kgaprox-35/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -1995,9 +2516,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/lomo-liso-vacuno/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -2007,9 +2529,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/lomo-liso-desgrasado/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -2019,9 +2542,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/lomo-liso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-liso",
@@ -2031,9 +2555,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/lomo-liso-porcionado-a-punto",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2043,9 +2568,23 @@
       "antes_kilo": 16990,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/lomo-vetado/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "lomo-vetado",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Lomo Vetado 1,2 kg",
+      "precio_kilo": 16690,
+      "antes_kilo": 17990,
+      "kilos": 1.2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Lomo-Vetado-1-2-kg/00360972550000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2055,9 +2594,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/lomo-vetado-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2067,9 +2607,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/lomo-vetado/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "lomo-vetado",
+      "tienda": "unimarc",
+      "producto": "Lomo vetado vacuno al vacío 1.5 Kg",
+      "precio_kilo": 18490,
+      "antes_kilo": null,
+      "kilos": 1.5,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/lomo-vetado-vac-porcion-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2079,9 +2633,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/lomo-vetado-importado/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2091,9 +2646,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/lomo-vetado/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2103,21 +2659,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/carnes-para-la-parrilla/products/lomo-vetado",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
       "tienda": "el-carnicero",
-      "producto": "Lomo Vetado Nacional 1 kg",
+      "producto": "Lomo Vetado Imp. Cat. V 1 kg",
       "precio_kilo": 18990,
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
-      "url": "https://www.elcarnicero.cl/lomo-vetado-nacional-1-kg",
-      "visto_el": "2026-12-28"
+      "url": "https://www.elcarnicero.cl/lomo-vetado-importado-1-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2127,9 +2685,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/lomo-vetado-vacuno/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2139,9 +2698,10 @@
       "antes_kilo": null,
       "kilos": 1.5,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/lomo-vetado-cat-v-35/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2151,9 +2711,10 @@
       "antes_kilo": null,
       "kilos": 2.2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/lomo-vetado-cat-v-40/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2163,9 +2724,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/lomo-vetado-vacuno/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2175,9 +2737,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/lomo-vetado/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2187,9 +2750,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/lomo-vetado",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2199,9 +2763,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/lomo-vetado/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2211,9 +2776,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/lomo-vetado-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado",
@@ -2223,9 +2789,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/lomo-vetado-porcionado-a-punto",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado-cerdo",
@@ -2235,9 +2802,10 @@
       "antes_kilo": 7990,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/lomo-vetado-de-cerdo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "lomo-vetado-cerdo",
@@ -2247,9 +2815,36 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/carnes-para-la-parrilla/products/lomo-vetado-de-cerdo",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "lomo-vetado-cerdo",
+      "tienda": "lider",
+      "producto": "Lomo vetado de cerdo sin hueso congelado 700 g",
+      "precio_kilo": 7990,
+      "antes_kilo": null,
+      "kilos": 0.7,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Lomo-vetado-de-cerdo-sin-hueso-congelado-700-g/00209400000000",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "lomo-vetado-cerdo",
+      "tienda": "unimarc",
+      "producto": "Lomo vetado cerdo Bluepork 450 gr",
+      "precio_kilo": 9978,
+      "antes_kilo": null,
+      "kilos": 0.45,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/lomo-vetado-bluepork-450-gr",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "malaya-cerdo",
@@ -2259,9 +2854,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/malaya/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "malaya-cerdo",
+      "tienda": "unimarc",
+      "producto": "Malaya de cerdo Fundo Rio Alegre congelado 400 gr",
+      "precio_kilo": 10975,
+      "antes_kilo": 12975,
+      "kilos": 0.4,
+      "formato": null,
+      "nota": "Precio del Club Unimarc",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/malaya-cerdo-fundo-rio-alegre-400-gr",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "malaya-cerdo",
@@ -2271,9 +2880,10 @@
       "antes_kilo": 13890,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/malaya-de-cerdo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "malaya-cerdo",
@@ -2283,9 +2893,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/malaya-cerdo-nacional/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "malaya-cerdo",
+      "tienda": "lider",
+      "producto": "Malaya de Cerdo 500 g",
+      "precio_kilo": 13980,
+      "antes_kilo": 17580,
+      "kilos": 0.5,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Malaya-de-Cerdo-500-g/00780462474066",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "malaya-cerdo",
@@ -2295,9 +2919,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/malaya-cerdo-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "malaya-cerdo",
@@ -2307,9 +2932,10 @@
       "antes_kilo": null,
       "kilos": 0.9,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/malaya-de-cerdo-super-cerdo-900-g/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "malaya-cerdo",
@@ -2319,9 +2945,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/malaya-1-kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "malaya-cerdo",
@@ -2331,9 +2958,10 @@
       "antes_kilo": null,
       "kilos": 0.4,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/malaya-de-cerdo-super-cerdo-400-gr-1983613/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "malaya-vacuno",
@@ -2343,9 +2971,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/malaya-novillo-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "malaya-vacuno",
@@ -2355,9 +2984,23 @@
       "antes_kilo": null,
       "kilos": 0.7,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/malaya-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "malaya-vacuno",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Malaya Premium",
+      "precio_kilo": 10990,
+      "antes_kilo": null,
+      "kilos": 1.2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Malaya-Premium/00209082000000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "palanca",
@@ -2367,9 +3010,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/palanca-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "palanca",
@@ -2379,9 +3023,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/palanca-importada-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "palanca",
@@ -2391,9 +3036,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/palanca/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "palanca",
@@ -2403,9 +3049,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/palanca-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "palanca",
@@ -2415,9 +3062,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/carnes-para-la-parrilla/products/palanca-carne",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "palanca",
@@ -2427,9 +3075,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/palanca",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "palanca",
+      "tienda": "unimarc",
+      "producto": "Palanca vacuno Importado al vacío 1.1 Kg",
+      "precio_kilo": 14990,
+      "antes_kilo": null,
+      "kilos": 1.1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/palanca-vacuno-vacio-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "palanca",
@@ -2439,9 +3101,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/palanca/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "palanca",
@@ -2451,9 +3114,10 @@
       "antes_kilo": null,
       "kilos": 1.2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/palanca-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "palanca",
@@ -2463,9 +3127,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/palanca/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "palanca",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Palanca Premium",
+      "precio_kilo": 19990,
+      "antes_kilo": null,
+      "kilos": 0.8,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Palanca-Premium/00218169000000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "palanca",
@@ -2475,9 +3153,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/palanca-a-punto",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2487,9 +3166,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/plateada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "plateada",
+      "tienda": "unimarc",
+      "producto": "Plateada vacuno Wagyu Beef al vacío 1.6 Kg",
+      "precio_kilo": 8990,
+      "antes_kilo": 19690,
+      "kilos": 1.6,
+      "formato": null,
+      "nota": "Precio solo por internet",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/plateada-vacuno-wagyu-nacional-granel-aprox-1-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2499,9 +3192,23 @@
       "antes_kilo": null,
       "kilos": 2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/plateada-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "plateada",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno plateada",
+      "precio_kilo": 10490,
+      "antes_kilo": null,
+      "kilos": 2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-plateada/00209424000000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2511,9 +3218,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/plateada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2523,9 +3231,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/plateada-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2535,9 +3244,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/plateada-importada-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2547,9 +3257,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/plateada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2559,9 +3270,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/carnes-para-la-parrilla/products/carne-plateada",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2571,9 +3283,10 @@
       "antes_kilo": null,
       "kilos": 1.5,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/plateada-cat-v-kg/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2583,9 +3296,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/plateada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2595,9 +3309,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/plateada-nacional-1-kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2607,9 +3322,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/plateada",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2619,9 +3335,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/plateada-v-2/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "plateada",
@@ -2631,9 +3348,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/plateada-a-punto",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "pollo-ganso",
+      "tienda": "unimarc",
+      "producto": "Pollo ganso vacuno Friboi Black Angus al vacío 1.4 Kg",
+      "precio_kilo": 8990,
+      "antes_kilo": 18190,
+      "kilos": 1.4,
+      "formato": null,
+      "nota": "Precio solo por internet",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/pollo-ganso-friboi-black-vacio-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2643,9 +3374,10 @@
       "antes_kilo": null,
       "kilos": 2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/pollo-ganso-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2655,9 +3387,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/pollo-ganso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2667,9 +3400,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/pollo-ganso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2679,9 +3413,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/pollo-ganso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "pollo-ganso",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Pollo Ganso 2,1 kg",
+      "precio_kilo": 12190,
+      "antes_kilo": null,
+      "kilos": 2.1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Pollo-Ganso-2-1-kg/00360857284000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2691,9 +3439,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/pollo-ganso-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2703,9 +3452,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/pollo-ganso-nacional-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2715,9 +3465,10 @@
       "antes_kilo": null,
       "kilos": 2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/pollo-ganso-paraguay-porcionado-vacio-kg/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2727,9 +3478,10 @@
       "antes_kilo": null,
       "kilos": 2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/pollo-ganso-paraguayo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2739,9 +3491,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/pollo-ganso",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2751,9 +3504,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/pollo-ganso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pollo-ganso",
@@ -2763,9 +3517,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/pollo-ganso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2775,9 +3530,10 @@
       "antes_kilo": null,
       "kilos": 1.6,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/posta-negra-cat-v-15/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2787,9 +3543,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/posta-negra/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2799,9 +3556,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/posta-negra/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2811,9 +3569,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/posta-negra-importada-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2823,9 +3582,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/posta-negra-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2835,9 +3595,36 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/posta-negra-vacuno/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "posta-negra",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Posta Negra 1,6 kg",
+      "precio_kilo": 13290,
+      "antes_kilo": null,
+      "kilos": 1.6,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Posta-Negra-1-6-kg/00360857307000",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "posta-negra",
+      "tienda": "unimarc",
+      "producto": "Posta negra vacuno al vacío 1.8 Kg",
+      "precio_kilo": 13290,
+      "antes_kilo": null,
+      "kilos": 1.8,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/posta-negra-vac-porc-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2847,9 +3634,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/posta-negra-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2859,9 +3647,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/posta-negra/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2871,9 +3660,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/posta-negra/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2883,9 +3673,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/posta-negra/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2895,9 +3686,10 @@
       "antes_kilo": null,
       "kilos": 1.6,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/posta-negra-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2907,9 +3699,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/posta-negra/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2919,9 +3712,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/posta-negra-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2931,9 +3725,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/posta-negra",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-negra",
@@ -2943,9 +3738,36 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/posta-negra-a-punto-congelado",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "posta-rosada",
+      "tienda": "unimarc",
+      "producto": "Posta rosada vacuno angus Azul Natural Beef al vacío 1.3 Kg",
+      "precio_kilo": 9990,
+      "antes_kilo": 20390,
+      "kilos": 1.3,
+      "formato": null,
+      "nota": "Precio solo por internet",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/posta-rosada-vco-argentina-anb-kg",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "posta-rosada",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Posta Rosada, 1,4 kg",
+      "precio_kilo": 10290,
+      "antes_kilo": 13290,
+      "kilos": 1.4,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Posta-Rosada-1-4-kg/00360017657000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -2955,21 +3777,10 @@
       "antes_kilo": null,
       "kilos": 5,
       "formato": "caja de 5 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/churrasco-de-vacuno/",
-      "visto_el": "2026-12-28"
-    },
-    {
-      "corte": "posta-rosada",
-      "tienda": "santa-isabel",
-      "producto": "Posta Rosada al Vacío 1.5 kg aprox.",
-      "precio_kilo": 10490,
-      "antes_kilo": null,
-      "kilos": 1.5,
-      "formato": null,
-      "mayorista": false,
-      "url": "https://www.santaisabel.cl/posta-rosada-cat-v-14/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -2979,9 +3790,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/posta-rosada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -2991,9 +3803,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/posta-rosada-importada-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "posta-rosada",
+      "tienda": "santa-isabel",
+      "producto": "Posta Rosada al Vacío 1.5 kg aprox.",
+      "precio_kilo": 12590,
+      "antes_kilo": null,
+      "kilos": 1.5,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.santaisabel.cl/posta-rosada-cat-v-14/p",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -3003,9 +3829,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/posta-rosada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -3015,9 +3842,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/posta-rosada-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -3027,9 +3855,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/posta-rosada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -3039,9 +3868,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/posta-rosada-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -3051,9 +3881,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/posta-rosada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -3063,9 +3894,10 @@
       "antes_kilo": null,
       "kilos": 1.6,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/posta-rosada-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -3075,9 +3907,10 @@
       "antes_kilo": null,
       "kilos": 3,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/caja-churrasco/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -3087,9 +3920,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/churrasco-de-posta-rosada",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "posta-rosada",
@@ -3099,9 +3933,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/posta-rosada-congelada",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3111,9 +3946,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/pulpa-pierna-caja-15-kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3123,9 +3959,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/pulpa-de-cerdo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3135,9 +3972,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/pulpa-parrillera/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3147,9 +3985,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/pulpa-deshuesada-cerdo-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3159,9 +3998,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/pulpa-de-cerdo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3171,9 +4011,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/pulpa-pierna-con-hueso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3183,9 +4024,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/pulpa-sin-hueso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "pulpa-cerdo",
+      "tienda": "lider",
+      "producto": "Pulpa Cerdo",
+      "precio_kilo": 5990,
+      "antes_kilo": null,
+      "kilos": 1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Pulpa-Cerdo/00209395000000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3195,9 +4050,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/pulpa-de-cerdo-super-kg/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "pulpa-cerdo",
+      "tienda": "unimarc",
+      "producto": "Pulpa pierna Super Cerdo sin hueso 1 Kg",
+      "precio_kilo": 5990,
+      "antes_kilo": null,
+      "kilos": 1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/pulpa-pierna-sin-hueso-super-cerdo-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3207,9 +4076,10 @@
       "antes_kilo": null,
       "kilos": 0.5,
       "formato": "desde 500 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/pulpa-pierna/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3219,9 +4089,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/pulpa-pierna-deshuesada/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3231,9 +4102,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/pulpa-s-hueso-don-cerdo-kg/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3243,9 +4115,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/pulpa-de-cerdo/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "pulpa-cerdo",
@@ -3255,9 +4128,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/pulpa-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "punta-ganso",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Punta de Ganso 2,0 kg",
+      "precio_kilo": 14490,
+      "antes_kilo": null,
+      "kilos": 2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Punta-de-Ganso-2-0-kg/00360857291000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-ganso",
@@ -3267,9 +4154,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/punta-de-ganso-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-ganso",
@@ -3279,9 +4167,10 @@
       "antes_kilo": null,
       "kilos": 1.4,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/punta-de-ganso-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-ganso",
@@ -3291,9 +4180,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/punta-ganso-nacional-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "punta-ganso",
+      "tienda": "unimarc",
+      "producto": "Punta ganso vacuno importado al vacío 1.6 Kg",
+      "precio_kilo": 16450,
+      "antes_kilo": null,
+      "kilos": 1.6,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/punta-de-ganso-vacuno-vacio",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-ganso",
@@ -3303,9 +4206,23 @@
       "antes_kilo": 20800,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/punta-de-ganso/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "punta-paleta",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Punta de Paleta 2,2 kg",
+      "precio_kilo": 8690,
+      "antes_kilo": 11390,
+      "kilos": 2.2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Punta-de-Paleta-2-2-kg/00360116138000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3315,9 +4232,23 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/punta-paleta-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "punta-paleta",
+      "tienda": "unimarc",
+      "producto": "Punta paleta vacuno Importado al vacío 3 Kg",
+      "precio_kilo": 11290,
+      "antes_kilo": null,
+      "kilos": 3,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/punta-de-paleta-vac-vco-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3327,9 +4258,10 @@
       "antes_kilo": null,
       "kilos": 1.7,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/punta-paleta-cat-v-14/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3339,9 +4271,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/punta-paleta-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3351,9 +4284,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/punta-paleta-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3363,9 +4297,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/punta-paleta-importada-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3375,9 +4310,10 @@
       "antes_kilo": null,
       "kilos": 1.4,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/punta-paleta-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3387,9 +4323,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/carnes-para-la-parrilla/products/punta-paleta",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3399,9 +4336,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/punta-paleta/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3411,9 +4349,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/punta-paleta",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3423,9 +4362,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/punta-paleta-v-2/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-paleta",
@@ -3435,9 +4375,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/punta-paleta/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3447,9 +4388,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/punta-picana/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3459,9 +4401,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/punta-picana-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3471,9 +4414,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/punta-picana/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "punta-picana",
+      "tienda": "bendita-carne",
+      "producto": "Punta Picana Categoría V",
+      "precio_kilo": 12721,
+      "antes_kilo": null,
+      "kilos": 20,
+      "formato": "caja de 20 kg",
+      "nota": null,
+      "mayorista": true,
+      "url": "https://benditacarne.cl/shop/punta-picana/",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3483,9 +4440,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/punta-picana-importada-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3495,9 +4453,10 @@
       "antes_kilo": null,
       "kilos": 1.05,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/punta-picana-nacional/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3507,9 +4466,23 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/punta-picana-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "punta-picana",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Punta de Picana 1 kg",
+      "precio_kilo": 14390,
+      "antes_kilo": null,
+      "kilos": 1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Punta-de-Picana-1-kg/00360446112000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3519,9 +4492,10 @@
       "antes_kilo": null,
       "kilos": 1.3,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/punta-picana-paraguaya/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3531,9 +4505,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/punta-picana",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3543,9 +4518,10 @@
       "antes_kilo": null,
       "kilos": 1.1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/punta-picana-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3555,9 +4531,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/punta-picana/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3567,9 +4544,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/punta-picana-kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "punta-picana",
+      "tienda": "unimarc",
+      "producto": "Punta picana vacuno Importado al vacío 1.6 Kg",
+      "precio_kilo": 18910,
+      "antes_kilo": null,
+      "kilos": 1.4,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/punta-de-picana-vacuno-al-vacio",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "punta-picana",
@@ -3579,21 +4570,49 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/punta-picana-a-punto",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "sobrecostilla",
+      "tienda": "lider",
+      "producto": "Carne de Vacuno Sobrecostilla, 1,6 kg",
+      "precio_kilo": 8690,
+      "antes_kilo": 10990,
+      "kilos": 1.7,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Sobrecostilla-1-6-kg/00360858861000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
       "tienda": "santa-isabel",
       "producto": "Sobrecostilla al Vacío 1.3 kg aprox.",
-      "precio_kilo": 8990,
-      "antes_kilo": null,
+      "precio_kilo": 8690,
+      "antes_kilo": 8990,
       "kilos": 1.3,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/sobrecostilla-cat-v-14/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "sobrecostilla",
+      "tienda": "unimarc",
+      "producto": "Sobrecostilla vacuno al vacío 1.4 Kg",
+      "precio_kilo": 8690,
+      "antes_kilo": 10790,
+      "kilos": 1.4,
+      "formato": null,
+      "nota": "Precio del Club Unimarc",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/sobrecostilla-vac-porc-kg",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3603,9 +4622,10 @@
       "antes_kilo": null,
       "kilos": 1.3,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/sobrecostilla-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3615,9 +4635,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/sobrecostilla/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3627,9 +4648,10 @@
       "antes_kilo": null,
       "kilos": 20,
       "formato": "caja de 20 kg",
+      "nota": null,
       "mayorista": true,
       "url": "https://benditacarne.cl/shop/sobrecostilla/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3639,9 +4661,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/sobrecostilla-importada-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3651,9 +4674,10 @@
       "antes_kilo": null,
       "kilos": 0.25,
       "formato": "desde 250 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/sobrecostilla-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3663,9 +4687,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/sobrecostilla/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3675,9 +4700,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/sobrecostilla/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3687,9 +4713,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/sobrecostilla/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3699,9 +4726,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://ventasonline.xn--doacarne-e3a.cl/collections/carnes-para-la-parrilla/products/sobrecostilla",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3711,9 +4739,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/sobrecostilla/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "sobrecostilla",
@@ -3723,9 +4752,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/sobrecostilla-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "tapabarriga",
+      "tienda": "lider",
+      "producto": "V tapabarriga",
+      "precio_kilo": 11490,
+      "antes_kilo": null,
+      "kilos": 1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/V-tapabarriga/00209498000000",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapabarriga",
@@ -3735,9 +4778,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/tapabarriga/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapabarriga",
@@ -3747,9 +4791,10 @@
       "antes_kilo": null,
       "kilos": 1.2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.jumbo.cl/tapabarriga-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapabarriga",
@@ -3759,9 +4804,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/tapabarriga-kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapabarriga",
@@ -3771,9 +4817,49 @@
       "antes_kilo": null,
       "kilos": 3.5,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/tapabarriga-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "tapabarriga",
+      "tienda": "unimarc",
+      "producto": "Tapabarriga vacuno Friboi Black Angus al vacío 1.9 Kg",
+      "precio_kilo": 18990,
+      "antes_kilo": 41090,
+      "kilos": 1.9,
+      "formato": null,
+      "nota": "Precio del Club Unimarc",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/tapabarriga-friboi-black-vacio-kg",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "tapapecho",
+      "tienda": "unimarc",
+      "producto": "Tapapecho vacuno angus Azul Natural Beef al vacío 1.2 Kg",
+      "precio_kilo": 8990,
+      "antes_kilo": 16590,
+      "kilos": 1.2,
+      "formato": null,
+      "nota": "Precio solo por internet",
+      "mayorista": false,
+      "url": "https://www.unimarc.cl/product/tapapecho-vco-argentina-anb-kg",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "tapapecho",
+      "tienda": "bendita-carne",
+      "producto": "Tapapecho Categoría V",
+      "precio_kilo": 9151,
+      "antes_kilo": null,
+      "kilos": 20,
+      "formato": "caja de 20 kg",
+      "nota": null,
+      "mayorista": true,
+      "url": "https://benditacarne.cl/shop/tapapecho-categoria-v/",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3783,9 +4869,23 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": "pieza entera o caja",
+      "nota": null,
       "mayorista": true,
       "url": "https://coldprotein.cl/producto/tapapecho/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "tapapecho",
+      "tienda": "jumbo",
+      "producto": "Tapapecho al Vacío 1.2 kg aprox.",
+      "precio_kilo": 9490,
+      "antes_kilo": null,
+      "kilos": 1.2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.jumbo.cl/tapapecho-cat-v/p",
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3795,9 +4895,10 @@
       "antes_kilo": null,
       "kilos": 0.5,
       "formato": "desde 500 g",
+      "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/tapapecho-categoria-v/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3807,9 +4908,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/tapapecho/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3819,9 +4921,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/tapapecho-importado-1-kg",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3831,9 +4934,10 @@
       "antes_kilo": null,
       "kilos": 1.5,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://www.santaisabel.cl/tapapecho-cat-v-15/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3843,9 +4947,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/tapapecho-1kg/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3855,21 +4960,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/tapapecho/",
-      "visto_el": "2026-12-28"
-    },
-    {
-      "corte": "tapapecho",
-      "tienda": "jumbo",
-      "producto": "Tapapecho al Vacío 1.2 kg aprox.",
-      "precio_kilo": 11990,
-      "antes_kilo": null,
-      "kilos": 1.2,
-      "formato": null,
-      "mayorista": false,
-      "url": "https://www.jumbo.cl/tapapecho-cat-v/p",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3879,9 +4973,10 @@
       "antes_kilo": null,
       "kilos": 2,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/tapapecho-v-paraguay/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3891,9 +4986,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/tapapecho/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3903,9 +4999,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://andres-carnederes-carniceria.cl/producto/tapapecho/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3915,9 +5012,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/tapapecho",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3927,9 +5025,10 @@
       "antes_kilo": null,
       "kilos": 7,
       "formato": null,
+      "nota": null,
       "mayorista": true,
       "url": "https://lacarne.cl/producto/brisket-o-tapapecho-pieza-entera-precio-por-kilo-10-990/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3939,9 +5038,10 @@
       "antes_kilo": null,
       "kilos": 1,
       "formato": "desde 1 kg",
+      "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/cubo-de-tapapecho/",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     },
     {
       "corte": "tapapecho",
@@ -3951,9 +5051,10 @@
       "antes_kilo": null,
       "kilos": null,
       "formato": null,
+      "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/tapapecho-a-punto",
-      "visto_el": "2026-12-28"
+      "visto_el": "2026-12-29"
     }
   ]
 }

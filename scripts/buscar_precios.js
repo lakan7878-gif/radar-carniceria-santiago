@@ -17,6 +17,9 @@ export const DIAS_DE_RESPALDO = 7;
 const LIMITE_MS = 30_000;
 const PAUSA_MS = 1_000;
 
+/** Página a la que Líder desvía cuando pide una comprobación humana. */
+const BLOQUEO = /\/blocked\b/;
+
 const esperar = (ms) => new Promise((listo) => setTimeout(listo, ms));
 
 async function pedir(url, { fetch, pausa }) {
@@ -27,12 +30,13 @@ async function pedir(url, { fetch, pausa }) {
         headers: { 'User-Agent': 'precios-carne/1.0', 'Accept-Language': 'es-CL' },
         signal: AbortSignal.timeout(LIMITE_MS),
       });
-      if (respuesta.ok) return await respuesta.text();
+      if (respuesta.ok && !BLOQUEO.test(respuesta.url)) return await respuesta.text();
     } catch (error) {
       if (intento >= 1) throw error;
     }
-    // Un 403 o un 429 es la tienda diciendo que no: no se insiste.
-    if (respuesta && (respuesta.status < 500 || intento >= 1)) throw new Error(`HTTP ${respuesta.status}`);
+    // Una comprobación humana, un 403 o un 429 es la tienda diciendo que no: no se insiste.
+    if (respuesta && BLOQUEO.test(respuesta.url)) throw new Error('pide comprobar que no es un robot');
+    if (respuesta && !respuesta.ok && (respuesta.status < 500 || intento >= 1)) throw new Error(`HTTP ${respuesta.status}`);
     await esperar(pausa);
   }
 }

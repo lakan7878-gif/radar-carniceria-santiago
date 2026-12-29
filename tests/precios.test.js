@@ -4,7 +4,8 @@ import { compararCorte, compararCortes, detalleFormato, enPesos, prepararPrecios
 import { combinarPrecios, leerTienda } from '../scripts/buscar_precios.js';
 import { calcularKilo, crearRegistros, kilosDe, pesos, quitarDudosos, reconocerCorte } from '../scripts/precio_kilo.js';
 import {
-  TIENDAS, leerAPunto, leerCarnibox, leerCencosud, leerColdProtein, leerDonaCarne, leerElCarnicero, leerEscudero, leerWoo,
+  TIENDAS, leerAPunto, leerCarnibox, leerCencosud, leerColdProtein, leerDonaCarne, leerElCarnicero, leerEscudero, leerLider,
+  leerUnimarc, leerWoo,
 } from '../scripts/tiendas.js';
 
 const HOY = '2026-12-28';
@@ -34,6 +35,9 @@ test('reconoce el corte y no lo confunde con otro animal o preparación', () => 
     ['Pack Medallón Lomo Liso 5 unidades', '', null],
     ['Chuletón de lomo liso', 'vacuno', null],
     ['CHULETAS lomo vetado', 'Ternero', null],
+    ['Costillar de Cerdo a la Chilena', 'cerdo', null],
+    ['Costillar de Cerdo Sureño Congelado 1,1 Kg', 'cerdo', null],
+    ['Costillar de Cerdo Chileno 1,2 Kg', 'cerdo', 'costillar-cerdo'],
   ];
   for (const [nombre, categorias, esperado] of casos) assert.equal(reconocerCorte(nombre, categorias), esperado, nombre);
 });
@@ -135,6 +139,71 @@ test('en Jumbo y Santa Isabel usa el precio sin tarjeta', () => {
   );
 });
 
+const paginaNext = (pageProps) =>
+  `<html><script id="__NEXT_DATA__" type="application/json">${JSON.stringify({ props: { pageProps } })}</script></html>`;
+
+test('Unimarc: avisa el precio de socio y no usa el que exige llevar dos', () => {
+  const producto = (name, precio, etiqueta) => ({
+    name,
+    categorySlug: 'carnes/cerdo/costillas-y-costillar',
+    detailUrl: '/costillar-seara/p',
+    sellers: [{ availableQuantity: 10000, ...precio }],
+    priceDetail: { promotionalTag: etiqueta ? { text: etiqueta } : null, discountPpumPrice: '$1.000 x kg' },
+  });
+  const cuerpo = paginaNext({
+    dehydratedState: {
+      queries: [{ state: { data: { availableProducts: [
+        producto('Costillar cerdo 3 Kg', { price: 16770, ppum: '$5.590 x Kg', ppumListPrice: '$7.690 x Kg', inOffer: true }, 'Club Unimarc'),
+        producto('Costillar 500 g', { price: 5890, ppum: '$11.780 x Kg', ppumListPrice: '$11.780 x Kg', inOffer: false }, 'Club Unimarc'),
+        producto('Aceite', { price: 5890, ppum: '$1.780 x Lt', ppumListPrice: '$1.780 x Lt', inOffer: false }),
+      ] } } }],
+    },
+  });
+  const leidos = leerUnimarc(cuerpo, { base: 'https://www.unimarc.cl' });
+  assert.deepEqual(
+    leidos.map((p) => [p.precioKilo, p.antesKilo, p.kilos, p.nota]),
+    [[5590, 7690, 3, 'Precio del Club Unimarc'], [11780, null, 0.5, null]],
+  );
+  assert.equal(leidos[0].url, 'https://www.unimarc.cl/product/costillar-seara');
+  assert.throws(() => leerUnimarc('<html>Verifica que eres humano</html>', {}), /ya no trae los productos/);
+
+  const unimarc = TIENDAS.find((t) => t.id === 'unimarc');
+  const { registros } = crearRegistros(leidos, unimarc, HOY);
+  const [visto] = prepararPrecios({ tiendas: [{ ...unimarc, nota: 'Compra mínima' }], precios: registros }, HOY);
+  assert.deepEqual(visto.notas, ['Precio del Club Unimarc', 'Compra mínima']);
+});
+
+test('Líder: calcula el kilo cuando solo da el gramo redondeado', () => {
+  const producto = (name, linePrice, wasPrice, unitPrice, extra = {}) => ({
+    name,
+    canonicalUrl: '/ip/producto/1?athbdg=L1300',
+    sellerType: 'INTERNAL',
+    departmentName: 'MEAT',
+    availabilityStatusV2: { value: 'IN_STOCK' },
+    priceInfo: { linePrice, wasPrice, unitPrice },
+    ...extra,
+  });
+  const cuerpo = paginaNext({
+    initialData: { searchResult: { itemStacks: [{ items: [
+      producto('Carne de Vacuno Lomo Vetado 1,2 kg', '$20.028', '$21.588', '$16.690/KG'),
+      producto('Malaya de Cerdo 500 g', '$6.990', '$8.790', '$14/Gramo'),
+      producto('Filete de otro vendedor 1 kg', '$5.000', '', '$5.000/KG', { sellerType: 'EXTERNAL' }),
+      producto('Costillar de Cerdo 1 kg', '$5.000', '', '$5.000/KG', { availabilityStatusV2: { value: 'OUT_OF_STOCK' } }),
+      producto('Protector Asiento de Autos 1 kg', '$8.990', '', '$8.990/KG', { departmentName: 'HOME' }),
+      { __typename: 'AdPlaceholder' },
+    ] }] } },
+  });
+  const leidos = leerLider(cuerpo, { base: 'https://www.lider.cl', categorias: '' });
+  const { registros } = crearRegistros(leidos, TIENDAS.find((t) => t.id === 'lider'), HOY);
+  assert.deepEqual(
+    registros.map((r) => [r.corte, r.precio_kilo, r.antes_kilo, r.kilos, r.url]),
+    [
+      ['lomo-vetado', 16690, 17990, 1.2, 'https://www.lider.cl/ip/producto/1'],
+      ['malaya-cerdo', 13980, 17580, 0.5, 'https://www.lider.cl/ip/producto/1'],
+    ],
+  );
+});
+
 test('lee las tiendas con página propia', () => {
   const carnicero = (nombre, precios, etiqueta = '') => `<article class="theme-block product-block product-block-product-feed">
     ${etiqueta}<h2><a href="/x" class="product-block__name" title="Ir a">${nombre}</a></h2>
@@ -186,6 +255,10 @@ test('no insiste ante un bloqueo y reintenta una falla del servidor', async () =
   pedidos = 0;
   const { registros } = await leerTienda(tienda, HOY, { fetch: responder(503, 200), pausa: 0 });
   assert.deepEqual([pedidos, registros.length], [2, 1]);
+  pedidos = 0;
+  const desviar = async () => (pedidos++, { ok: true, status: 200, url: 'https://t.cl/blocked?url=x', text: async () => 'x' });
+  await assert.rejects(leerTienda(tienda, HOY, { fetch: desviar, pausa: 0 }), /no es un robot/);
+  assert.equal(pedidos, 1);
   await assert.rejects(leerTienda({ ...tienda, leer: () => [] }, HOY, { fetch: responder(200), pausa: 0 }), /ningún corte/);
 });
 

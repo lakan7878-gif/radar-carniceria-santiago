@@ -82,7 +82,7 @@ function enlaceTienda(clase, precio, texto) {
 }
 
 function detalles(precio) {
-  return [detalleFormato(precio), precio.nota, precio.fecha && `Precio del ${fechaCorta(precio.fecha)}`].filter(Boolean);
+  return [detalleFormato(precio), ...precio.notas, precio.fecha && `Precio del ${fechaCorta(precio.fecha)}`].filter(Boolean);
 }
 
 /** El nombre del producto, salvo que solo repita el del corte. */
@@ -186,10 +186,11 @@ function pintarNota(tiendas) {
         'p',
         null,
         'Es el precio por kilo que cada tienda publica en su web, con IVA y sin despacho. En el local puede ser otro. ' +
-          'No se cuentan los precios que exigen una tarjeta ni los cortes adobados o ahumados.',
+          'No se cuentan los precios que exigen una tarjeta ni los cortes adobados o ahumados. ' +
+          'Los precios de socio del Club Unimarc sí se cuentan, y llevan el aviso.',
       ),
       el('p', null, `Tiendas con precio hoy: ${tiendas.join(', ')}.`),
-      el('p', null, 'Líder, Unimarc y Tottus no permiten la lectura automática de sus precios, así que no aparecen.'),
+      el('p', null, 'Tottus no permite la lectura automática de sus precios, así que no aparece.'),
     ),
   );
 }

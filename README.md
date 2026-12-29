@@ -1,6 +1,6 @@
 # Radar Carnicero Santiago
 
-Muestra las carnicerías de la Región Metropolitana que abrieron en los últimos 30 días o abrirán en los próximos 30, con sus ofertas de inauguración. También compara el precio por kilo de cada corte en 16 tiendas. Se actualiza sola todos los días a las 09:00 y funciona gratis con GitHub Pages, GitHub Actions y el plan gratuito de Tavily.
+Muestra las carnicerías de la Región Metropolitana que abrieron en los últimos 30 días o abrirán en los próximos 30, con sus ofertas de inauguración. También compara el precio por kilo de cada corte en 18 tiendas. Se actualiza sola todos los días a las 09:00 y funciona gratis con GitHub Pages, GitHub Actions y el plan gratuito de Tavily.
 
 > `data/aperturas.json` trae 8 locales **inventados** para probar la página. Se borran solos en la primera búsqueda automática.
 
@@ -69,8 +69,8 @@ El filtro puede equivocarse: abre la publicación antes de cruzar la ciudad.
 
 `scripts/buscar_precios.js` lee una vez al día los precios que las tiendas publican en su web, los lleva a precio por kilo y guarda en `data/precios.json` el más barato de cada corte en cada tienda. No usa Tavily, así que no gasta créditos.
 
-- **Qué tiendas:** las 16 de `scripts/tiendas.js`. Líder, Unimarc, Tottus, Carnes Kar y Corrales del Sur bloquean la lectura automática y quedan fuera. De Doña Carne y Carnibox se leen los productos de la portada; de Escudero, solo los destacados.
-- **Qué precio:** el normal, con IVA y sin despacho. No cuenta los que exigen una tarjeta. En el local puede ser otro.
+- **Qué tiendas:** las 18 de `scripts/tiendas.js`. Tottus, Carnes Kar y Corrales del Sur bloquean la lectura automática y quedan fuera. De Doña Carne y Carnibox se leen los productos de la portada; de Escudero, solo los destacados. Los precios de Líder son los del local que su web asigna por defecto (Vitacura).
+- **Qué precio:** el normal, con IVA y sin despacho. No cuenta los que exigen una tarjeta o llevar dos unidades. Los de socio del Club Unimarc sí se cuentan y llevan el aviso "Precio del Club Unimarc". En el local puede ser otro.
 - **Qué se descarta:** adobados, ahumados, packs y molidas; productos agotados; precios sin peso claro, y los que cuestan menos de la mitad que en las demás tiendas.
 - **Mayoristas:** las piezas o cajas de 5 kg o más solo compiten si activas "Incluir piezas enteras y cajas mayoristas".
 - **Si una tienda no responde:** se muestra su último precio, con la fecha, por hasta 7 días.

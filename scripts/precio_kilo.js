@@ -14,7 +14,7 @@ const FRACCION_DUDOSA = 0.45;
 
 // Adobados y ahumados cuestan distinto que el corte solo.
 const PREPARADO =
-  /\b(adobad|marinad|acaramelad|ahumad|alinad|alino|apanad|sazonad|rellen|chimichurri|mostaza|merken|merquen|bbq|barbecue|teriyaki|ajo|oregano|limon|hierbas|cerveza|especias|pimenton|salsa|precocid|cocid)/;
+  /\b(adobad|marinad|acaramelad|ahumad|alinad|alino|apanad|sazonad|rellen|chimichurri|mostaza|merken|merquen|bbq|barbecue|teriyaki|ajo|oregano|limon|hierbas|cerveza|especias|pimenton|salsa|precocid|cocid|sureno|criollo|(a la|cerdo) chilena)/;
 // Mezclas, elaborados y cortes con hueso que solo nombran al corte.
 const OTRO_PRODUCTO =
   /\b(pack|packs|combo|box|parrillada|hamburguesas?|molida|tartaro|chorizos?|longanizas?|jamon|salame|empanadas?|brochetas?|tomahawk|t bone|chuleton|entrecot|recortes?|cubos|baby|ribs)\b|\bchuletas?\b(?! (de )?(centro|vetadas?)\b)|\blomo (liso|vetado) c(on|\/) ?hueso/;
@@ -149,6 +149,7 @@ export function crearRegistros(productos, tienda, hoy) {
       antes_kilo: calculo.antesKilo,
       kilos: calculo.kilos,
       formato: producto.formato ?? null,
+      nota: producto.nota ?? null,
       mayorista,
       url: producto.url ?? tienda.url,
       visto_el: hoy,

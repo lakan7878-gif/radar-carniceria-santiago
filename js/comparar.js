@@ -23,7 +23,7 @@ export function prepararPrecios(datos, hoy) {
         corte: r.corte,
         tienda: tienda.nombre,
         idTienda: tienda.id,
-        nota: tienda.nota || null,
+        notas: [r.nota, tienda.nota].filter(Boolean),
         producto: r.producto,
         kilo: r.precio_kilo,
         antes: r.antes_kilo > r.precio_kilo ? r.antes_kilo : null,
