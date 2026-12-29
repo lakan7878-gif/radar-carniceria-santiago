@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-29T13:51:26.939Z",
+  "ultima_actualizacion": "2026-12-29T14:49:31.006Z",
   "tiendas": [
     {
       "id": "dona-carne",
@@ -157,19 +157,6 @@
     },
     {
       "corte": "abastero",
-      "tienda": "jumbo",
-      "producto": "Abastero al Vacío 1.7 kg aprox.",
-      "precio_kilo": 9190,
-      "antes_kilo": null,
-      "kilos": 1.7,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.jumbo.cl/abastero-cat-v/p",
-      "visto_el": "2026-12-29"
-    },
-    {
-      "corte": "abastero",
       "tienda": "bendita-carne",
       "producto": "Abastero Categoría V",
       "precio_kilo": 10698,
@@ -218,6 +205,19 @@
       "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/abastero-importado/",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "abastero",
+      "tienda": "jumbo",
+      "producto": "Abastero al Vacío 1.7 kg aprox.",
+      "precio_kilo": 11990,
+      "antes_kilo": null,
+      "kilos": 1.7,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.jumbo.cl/abastero-cat-v/p",
       "visto_el": "2026-12-29"
     },
     {
@@ -2029,19 +2029,6 @@
     },
     {
       "corte": "huachalomo",
-      "tienda": "jumbo",
-      "producto": "Huachalomo al Vacío 1.4 kg aprox.",
-      "precio_kilo": 9190,
-      "antes_kilo": null,
-      "kilos": 1.4,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.jumbo.cl/huachalomo-cat-v/p",
-      "visto_el": "2026-12-29"
-    },
-    {
-      "corte": "huachalomo",
       "tienda": "cold-protein",
       "producto": "Huachalomo",
       "precio_kilo": 9850,
@@ -2129,6 +2116,19 @@
       "nota": null,
       "mayorista": false,
       "url": "https://coldprotein.cl/producto/huachalomo/",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "huachalomo",
+      "tienda": "jumbo",
+      "producto": "Huachalomo al Vacío 1.4 kg aprox.",
+      "precio_kilo": 11990,
+      "antes_kilo": null,
+      "kilos": 1.4,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.jumbo.cl/huachalomo-cat-v/p",
       "visto_el": "2026-12-29"
     },
     {
@@ -3784,6 +3784,19 @@
     },
     {
       "corte": "posta-rosada",
+      "tienda": "santa-isabel",
+      "producto": "Posta Rosada al Vacío 1.5 kg aprox.",
+      "precio_kilo": 10490,
+      "antes_kilo": null,
+      "kilos": 1.5,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.santaisabel.cl/posta-rosada-cat-v-14/p",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "posta-rosada",
       "tienda": "cold-protein",
       "producto": "Posta Rosada",
       "precio_kilo": 10900,
@@ -3806,19 +3819,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/posta-rosada-importada-1-kg",
-      "visto_el": "2026-12-29"
-    },
-    {
-      "corte": "posta-rosada",
-      "tienda": "santa-isabel",
-      "producto": "Posta Rosada al Vacío 1.5 kg aprox.",
-      "precio_kilo": 12590,
-      "antes_kilo": null,
-      "kilos": 1.5,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.santaisabel.cl/posta-rosada-cat-v-14/p",
       "visto_el": "2026-12-29"
     },
     {
@@ -4616,19 +4616,6 @@
     },
     {
       "corte": "sobrecostilla",
-      "tienda": "jumbo",
-      "producto": "Sobrecostilla al Vacío 1.3 kg aprox.",
-      "precio_kilo": 9190,
-      "antes_kilo": null,
-      "kilos": 1.3,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.jumbo.cl/sobrecostilla-cat-v/p",
-      "visto_el": "2026-12-29"
-    },
-    {
-      "corte": "sobrecostilla",
       "tienda": "cold-protein",
       "producto": "Sobrecostilla",
       "precio_kilo": 9550,
@@ -4716,6 +4703,19 @@
       "nota": null,
       "mayorista": false,
       "url": "https://carnesdarc.cl/producto/sobrecostilla/",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "sobrecostilla",
+      "tienda": "jumbo",
+      "producto": "Sobrecostilla al Vacío 1.3 kg aprox.",
+      "precio_kilo": 11990,
+      "antes_kilo": null,
+      "kilos": 1.3,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.jumbo.cl/sobrecostilla-cat-v/p",
       "visto_el": "2026-12-29"
     },
     {
