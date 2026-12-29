@@ -8,6 +8,7 @@ export const CORTES = [
   { id: 'lomo-vetado', nombre: 'Lomo vetado', animal: 'vacuno', patron: /\blomo vetado\b/, habitual: true },
   { id: 'lomo-liso', nombre: 'Lomo liso', animal: 'vacuno', patron: /\blomo liso\b/, habitual: true },
   { id: 'filete', nombre: 'Filete', animal: 'vacuno', patron: /\bfiletes?\b/, habitual: true },
+  { id: 'sobrecostilla', nombre: 'Sobrecostilla', animal: 'vacuno', patron: /\bsobre ?costilla\b/, habitual: true },
 
   { id: 'abastero', nombre: 'Abastero', animal: 'vacuno', patron: /\babastero\b/ },
   { id: 'asado-carnicero', nombre: 'Asado carnicero', animal: 'vacuno', patron: /\basado (del? )?carnicero\b/ },
@@ -25,7 +26,6 @@ export const CORTES = [
   { id: 'punta-ganso', nombre: 'Punta de ganso', animal: 'vacuno', patron: /\bpunta (de )?ganso\b/ },
   { id: 'punta-paleta', nombre: 'Punta paleta', animal: 'vacuno', patron: /\bpunta (de )?paleta\b/ },
   { id: 'punta-picana', nombre: 'Punta picana', animal: 'vacuno', patron: /\bpunta (de )?picana\b|\bpicanh?a\b/ },
-  { id: 'sobrecostilla', nombre: 'Sobrecostilla', animal: 'vacuno', patron: /\bsobrecostilla\b/ },
   { id: 'tapabarriga', nombre: 'Tapabarriga', animal: 'vacuno', patron: /\btapabarriga\b/ },
   { id: 'tapapecho', nombre: 'Tapapecho', animal: 'vacuno', patron: /\btapapecho\b/ },
 

@@ -1,7 +1,7 @@
 // Sección "¿Dónde está más barata la carne?".
 
 import { CORTES } from './cortes.js';
-import { CORTES_HABITUALES, compararCortes, detalleFormato, enPesos, prepararPrecios } from './comparar.js';
+import { CORTES_HABITUALES, compararCortes, detalleFormato, elegidosAlAbrir, enPesos, prepararPrecios } from './comparar.js';
 import { fechaCorta, hoyEnSantiago, momentoLegible } from './fechas.js';
 import { sinTildes } from './locales.js';
 import { el } from './dom.js';
@@ -16,17 +16,16 @@ let precios = [];
 
 function leerElegidos() {
   try {
-    const guardados = JSON.parse(localStorage.getItem(CLAVE));
-    if (Array.isArray(guardados)) return guardados.filter((id) => CORTES.some((c) => c.id === id));
+    return elegidosAlAbrir(JSON.parse(localStorage.getItem(CLAVE)));
   } catch {
     // Sin almacenamiento o con datos rotos: se parte de los habituales.
+    return CORTES_HABITUALES;
   }
-  return CORTES_HABITUALES;
 }
 
 function guardarElegidos() {
   try {
-    localStorage.setItem(CLAVE, JSON.stringify([...elegidos]));
+    localStorage.setItem(CLAVE, JSON.stringify({ elegidos: [...elegidos], habituales: CORTES_HABITUALES }));
   } catch {
     // Modo privado: la selección dura hasta cerrar la página.
   }

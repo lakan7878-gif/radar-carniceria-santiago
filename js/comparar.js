@@ -9,6 +9,20 @@ export const DIAS_VIGENTE = 7;
 
 export const CORTES_HABITUALES = CORTES.filter((c) => c.habitual).map((c) => c.id);
 
+/**
+ * Cortes elegidos al abrir la página. Respeta lo guardado y suma los habituales
+ * que se agregaron después de guardarlo.
+ */
+export function elegidosAlAbrir(guardado) {
+  // Antes se guardaba solo la lista, y la sobrecostilla aún no era habitual.
+  const { elegidos, habituales } = Array.isArray(guardado)
+    ? { elegidos: guardado, habituales: CORTES_HABITUALES.filter((id) => id !== 'sobrecostilla') }
+    : (guardado ?? {});
+  if (!Array.isArray(elegidos) || !Array.isArray(habituales)) return CORTES_HABITUALES;
+  const nuevos = CORTES_HABITUALES.filter((id) => !habituales.includes(id));
+  return [...new Set([...elegidos, ...nuevos])].filter((id) => CORTES.some((c) => c.id === id));
+}
+
 /** Revisa los datos leídos de las tiendas y descarta lo incompleto o vencido. */
 export function prepararPrecios(datos, hoy) {
   const tiendas = new Map((datos?.tiendas ?? []).map((t) => [t.id, t]));

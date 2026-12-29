@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { compararCorte, compararCortes, detalleFormato, enPesos, prepararPrecios } from '../js/comparar.js';
+import {
+  CORTES_HABITUALES, compararCorte, compararCortes, detalleFormato, elegidosAlAbrir, enPesos, prepararPrecios,
+} from '../js/comparar.js';
 import { combinarPrecios, leerTienda } from '../scripts/buscar_precios.js';
 import { calcularKilo, crearRegistros, kilosDe, pesos, quitarDudosos, reconocerCorte } from '../scripts/precio_kilo.js';
 import {
@@ -23,6 +25,8 @@ test('reconoce el corte y no lo confunde con otro animal o preparación', () => 
     ['Pollo Ganso Nacional 1 kg', 'vacuno', 'pollo-ganso'],
     ['Punta Ganso Nacional 1 kg', 'vacuno', 'punta-ganso'],
     ['Entraña premium', 'vacuno', 'entrana'],
+    ['Sobre Costilla Cat. V 1 kg', 'vacuno', 'sobrecostilla'],
+    ['Carne de Vacuno Sobrecostilla, 1,6 kg', '', 'sobrecostilla'],
     ['Malaya', '', null], // no dice de qué animal
     ['Medallones Filete de Cerdo Super Cerdo 400 g', 'cerdo', null],
     ['Filete de merluza 1 kg', '', null],
@@ -296,6 +300,14 @@ test('la web compara un precio por tienda y elige el más barato', () => {
   assert.deepEqual(grupos.map((g) => [g.corte.id, g.precios.length]), [['costillar-cerdo', 1], ['lomo-liso', 0], ['filete', 2]]);
   assert.equal(ganador.corte.id, 'costillar-cerdo');
   assert.equal(compararCortes(precios, new Set()).ganador, null);
+});
+
+test('un corte habitual nuevo se suma a lo ya elegido, y si se quita no vuelve', () => {
+  assert.deepEqual(elegidosAlAbrir(null), CORTES_HABITUALES);
+  assert.ok(CORTES_HABITUALES.includes('sobrecostilla'));
+  assert.deepEqual(elegidosAlAbrir(['filete', 'palanca', 'inventado']), ['filete', 'palanca', 'sobrecostilla']);
+  assert.deepEqual(elegidosAlAbrir({ elegidos: ['filete'], habituales: CORTES_HABITUALES }), ['filete']);
+  assert.deepEqual(elegidosAlAbrir({ elegidos: [], habituales: CORTES_HABITUALES }), []);
 });
 
 test('explica cuánto hay que comprar', () => {
