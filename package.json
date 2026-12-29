@@ -2,11 +2,12 @@
   "name": "radar-carnicero-santiago",
   "version": "1.0.0",
   "private": true,
-  "description": "Aperturas recientes y próximas de carnicerías en la Región Metropolitana de Santiago.",
+  "description": "Aperturas de carnicerías en Santiago y comparación del precio por kilo de cada corte.",
   "type": "module",
   "engines": { "node": ">=20" },
   "scripts": {
     "buscar": "node scripts/buscar_aperturas.js",
+    "precios": "node scripts/buscar_precios.js",
     "test": "node --test"
   }
 }

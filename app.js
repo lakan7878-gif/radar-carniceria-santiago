@@ -5,6 +5,7 @@ import { crearMarcas } from './js/marcas.js';
 import { crearDial } from './js/dial.js';
 import { crearTarjeta } from './js/tarjeta.js';
 import { el } from './js/dom.js';
+import { cargarPrecios } from './js/precios.js';
 
 const URL_DATOS = 'data/aperturas.json';
 const MINUTOS_PARA_RECARGAR = 10;
@@ -166,7 +167,11 @@ formulario.addEventListener('submit', (evento) => {
 
 document.addEventListener('visibilitychange', () => {
   if (document.hidden) return;
-  if (Date.now() - cargadoEn > MINUTOS_PARA_RECARGAR * 60_000) cargar();
+  if (Date.now() - cargadoEn > MINUTOS_PARA_RECARGAR * 60_000) {
+    cargar();
+    cargarPrecios();
+  }
 });
 
 cargar();
+cargarPrecios();

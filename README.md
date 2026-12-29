@@ -1,6 +1,6 @@
 # Radar Carnicero Santiago
 
-Muestra las carnicerías de la Región Metropolitana que abrieron en los últimos 30 días o abrirán en los próximos 30, con sus ofertas de inauguración. Se actualiza sola todos los días a las 09:00 y funciona gratis con GitHub Pages, GitHub Actions y el plan gratuito de Tavily.
+Muestra las carnicerías de la Región Metropolitana que abrieron en los últimos 30 días o abrirán en los próximos 30, con sus ofertas de inauguración. También compara el precio por kilo de cada corte en 16 tiendas. Se actualiza sola todos los días a las 09:00 y funciona gratis con GitHub Pages, GitHub Actions y el plan gratuito de Tavily.
 
 > `data/aperturas.json` trae 8 locales **inventados** para probar la página. Se borran solos en la primera búsqueda automática.
 
@@ -50,7 +50,7 @@ $env:TAVILY_API_KEY = "tvly-..."
 npm run buscar
 ```
 
-`npm test` prueba el filtro, el buscador y las reglas de fechas sin gastar créditos.
+`npm test` prueba el filtro, los buscadores, los precios y las reglas de fechas sin gastar créditos.
 
 ## Cómo decide qué mostrar
 
@@ -65,8 +65,26 @@ npm run buscar
 
 El filtro puede equivocarse: abre la publicación antes de cruzar la ciudad.
 
+## Precios de la carne
+
+`scripts/buscar_precios.js` lee una vez al día los precios que las tiendas publican en su web, los lleva a precio por kilo y guarda en `data/precios.json` el más barato de cada corte en cada tienda. No usa Tavily, así que no gasta créditos.
+
+- **Qué tiendas:** las 16 de `scripts/tiendas.js`. Líder, Unimarc, Tottus, Carnes Kar y Corrales del Sur bloquean la lectura automática y quedan fuera. De Doña Carne y Carnibox se leen los productos de la portada; de Escudero, solo los destacados.
+- **Qué precio:** el normal, con IVA y sin despacho. No cuenta los que exigen una tarjeta. En el local puede ser otro.
+- **Qué se descarta:** adobados, ahumados, packs y molidas; productos agotados; precios sin peso claro, y los que cuestan menos de la mitad que en las demás tiendas.
+- **Mayoristas:** las piezas o cajas de 5 kg o más solo compiten si activas "Incluir piezas enteras y cajas mayoristas".
+- **Si una tienda no responde:** se muestra su último precio, con la fecha, por hasta 7 días.
+
+Si una tienda cambia su página, su lector puede dejar de funcionar. En Actions aparece como "Tiendas sin leer". Para actualizar los precios desde tu computador:
+
+```powershell
+npm run precios
+```
+
 ## Ajustes frecuentes
 
+- **Agregar un corte:** lista `CORTES` en `js/cortes.js`. Los que llevan `habitual: true` vienen elegidos la primera vez.
+- **Agregar una tienda:** lista `TIENDAS` en `scripts/tiendas.js`. Si usa WooCommerce basta con su dirección.
 - **Agregar una cadena:** lista `CADENAS` en `scripts/filtro.js`.
 - **Aceptar más o menos resultados:** `PUNTAJE_MINIMO` en `scripts/filtro.js`. El registro de cada ejecución en Actions muestra los puntajes y, en "Casi aceptados", las carnicerías que quedaron fuera y por qué.
 - **Cambiar la cantidad de búsquedas:** `BUSQUEDAS_POR_DIA` en `scripts/buscar_aperturas.js`. Cada una cuesta un crédito.
@@ -76,10 +94,14 @@ El filtro puede equivocarse: abre la publicación antes de cruzar la ciudad.
 
 ```
 index.html, styles.css, app.js   Página
-js/                              Módulos de la página (fechas, filtros, dial, tarjetas)
-data/aperturas.json              Datos que muestra la página
+js/                              Módulos de la página (fechas, filtros, dial, tarjetas, precios)
+data/aperturas.json              Aperturas que muestra la página
+data/precios.json                Precios por kilo que muestra la página
 scripts/buscar_aperturas.js      Consulta Tavily y actualiza los datos
 scripts/filtro.js                Reglas, puntaje y duplicados
+scripts/buscar_precios.js        Lee las tiendas y actualiza los precios
+scripts/tiendas.js               Tiendas y cómo se lee cada una
+scripts/precio_kilo.js           Reconoce el corte y calcula el precio por kilo
 tests/                           Pruebas
-.github/workflows/actualizar.yml Búsqueda diaria y publicación
+.github/workflows/actualizar.yml Actualización diaria y publicación
 ```

@@ -31,6 +31,11 @@ jobs:
         with:
           node-version: 24
 
+      # Va primero y no detiene el resto: los precios y las aperturas son independientes.
+      - name: Leer precios
+        run: node scripts/buscar_precios.js
+        continue-on-error: true
+
       - name: Buscar aperturas
         id: buscar
         run: node scripts/buscar_aperturas.js
@@ -38,24 +43,26 @@ jobs:
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
 
       - name: Guardar cambios
+        if: ${{ !cancelled() }} # si falla Tavily, igual se guardan los precios
         env:
           NUEVAS: ${{ steps.buscar.outputs.nuevas }}
         run: |
-          if git diff --quiet -- data/aperturas.json; then
+          git add data/aperturas.json data/precios.json
+          if git diff --cached --quiet; then
             echo "Sin cambios."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/aperturas.json
-          git commit -m "Datos: ${NUEVAS:-0} aperturas nuevas"
+          git commit -m "Datos: precios al día y ${NUEVAS:-0} aperturas nuevas"
           git pull --rebase origin main
           git push origin HEAD:main
 
   publicar:
     needs: buscar
-    # Corre después de buscar o, en un push, cuando buscar se omite.
-    if: ${{ !cancelled() && needs.buscar.result != 'failure' }}
+    # Corre después de buscar o, en un push, cuando buscar se omite. Si la búsqueda
+    # de aperturas falla, publica igual lo que se alcanzó a guardar.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:

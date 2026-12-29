@@ -35,6 +35,7 @@ body {
 
 h1,
 h2,
+h3,
 p {
   margin: 0;
 }
@@ -78,6 +79,21 @@ select {
 
 /* Cabecera y dial */
 
+.secciones {
+  display: flex;
+  gap: 20px;
+}
+
+.secciones a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--blanco);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  text-underline-offset: 4px;
+}
+
 .cabecera {
   background: var(--carmin);
   color: var(--blanco);
@@ -90,7 +106,7 @@ select {
 .cabecera-interior {
   display: grid;
   gap: 14px;
-  padding-top: 18px;
+  padding-top: 4px;
 }
 
 .presentacion h1 {
@@ -641,6 +657,288 @@ select {
   padding-inline: 20px;
 }
 
+/* Precios de la carne */
+
+.precios {
+  padding-block: 32px 48px;
+  border-top: 6px solid var(--carmin);
+  background: var(--blanco);
+}
+
+.precios:focus {
+  outline: none;
+}
+
+.precios-titulo h2 {
+  max-width: 18ch;
+  font-size: clamp(1.625rem, 7vw, 2.5rem);
+  font-weight: 900;
+  font-stretch: 112%;
+  line-height: 1.04;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.precios-titulo p {
+  max-width: 62ch;
+  margin-top: 8px;
+  color: var(--humo);
+}
+
+.cortes {
+  margin-top: 20px;
+}
+
+.cortes fieldset {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.cortes legend {
+  padding: 0 0 8px;
+  font-weight: 700;
+}
+
+.fichas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.ficha {
+  position: relative;
+  cursor: pointer;
+}
+
+.ficha input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.ficha span {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 6px 14px;
+  border: 1px solid var(--borde);
+  border-radius: var(--radio);
+  font-size: 0.9375rem;
+  font-weight: 600;
+  font-stretch: 92%;
+}
+
+.ficha input:checked + span {
+  border-color: var(--tinta);
+  background: var(--tinta);
+  color: var(--blanco);
+}
+
+.ficha input:checked + span::before {
+  content: "";
+  width: 6px;
+  height: 11px;
+  margin: -3px 10px 0 2px;
+  border: solid var(--cartulina);
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg);
+}
+
+.ficha input:focus-visible + span {
+  outline: 3px solid var(--tinta);
+  outline-offset: 2px;
+}
+
+.precios summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  list-style: none;
+  cursor: pointer;
+}
+
+.precios summary::-webkit-details-marker {
+  display: none;
+}
+
+.precios summary::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin: -4px 2px 0;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+.precios details[open] > summary::before {
+  margin-top: 4px;
+  transform: rotate(-135deg);
+}
+
+.mas-cortes {
+  margin-top: 8px;
+}
+
+.mas-cortes fieldset {
+  margin-bottom: 14px;
+}
+
+.mas-cortes legend {
+  font-size: 0.875rem;
+  color: var(--humo);
+}
+
+.ganador {
+  display: grid;
+  gap: 2px;
+  margin-top: 16px;
+  padding: 16px 18px 18px;
+  background: var(--cartulina);
+}
+
+.ganador-titulo {
+  font-weight: 600;
+}
+
+.ganador strong {
+  font-size: clamp(3rem, 15vw, 5rem);
+  font-weight: 900;
+  font-stretch: 84%;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+.ganador small {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.ganador-donde {
+  font-size: 1.1875rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.lista-cortes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 330px), 1fr));
+  gap: 16px;
+  align-items: start;
+  margin-top: 16px;
+}
+
+.corte {
+  display: grid;
+  gap: 12px;
+  padding: 16px 16px 8px;
+  border-radius: var(--radio);
+  background: var(--acero);
+}
+
+.corte h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.corte-precio {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 8px;
+  padding: 8px 12px 9px;
+  background: var(--cartulina);
+}
+
+.corte-precio strong {
+  font-size: 2.125rem;
+  font-weight: 900;
+  font-stretch: 84%;
+  line-height: 1.05;
+}
+
+.corte-precio span {
+  font-weight: 600;
+}
+
+.corte-antes {
+  margin-left: auto;
+  font-size: 0.875rem;
+}
+
+.corte-datos {
+  font-size: 0.9375rem;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.corte-datos .corte-tienda {
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.corte-vacio,
+.corte-unico {
+  padding-bottom: 8px;
+  color: var(--humo);
+  font-size: 0.9375rem;
+}
+
+.comparacion {
+  margin: 0;
+  padding: 0 0 8px;
+  list-style: none;
+}
+
+.comparacion li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  padding-block: 10px;
+  border-top: 1px solid var(--borde);
+  font-size: 0.8125rem;
+  line-height: 1.35;
+}
+
+.fila-tienda {
+  display: inline-block;
+  padding-block: 2px;
+  color: var(--tinta);
+  font-size: 0.9375rem;
+  font-weight: 700;
+  text-underline-offset: 3px;
+}
+
+.fila-precio {
+  text-align: right;
+}
+
+.fila-precio strong {
+  display: block;
+  font-size: 1.0625rem;
+  font-weight: 800;
+}
+
+.precios-nota {
+  max-width: 75ch;
+  margin-top: 20px;
+}
+
+.precios-nota p {
+  margin-bottom: 10px;
+  font-size: 0.9375rem;
+}
+
 /* En el celular el campo y los botones se explican solos: la etiqueta queda
    para lectores de pantalla y la primera tarjeta aparece antes. */
 @media (max-width: 819px) {
@@ -676,7 +974,7 @@ select {
     grid-template-columns: 1fr minmax(0, 460px);
     gap: 40px;
     align-items: end;
-    padding-top: 22px;
+    padding-top: 0;
   }
 
   .presentacion {
