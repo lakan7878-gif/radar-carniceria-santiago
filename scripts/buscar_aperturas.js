@@ -17,6 +17,7 @@ const TAVILY = 'https://api.tavily.com/search';
 // 25 al día son 775 en un mes de 31 días: quedan 225 para ejecuciones manuales.
 export const BUSQUEDAS_POR_DIA = 25;
 
+const CASI_EN_REGISTRO = 60;
 const REINTENTOS = 2;
 const ESPERA_MS = 2_000;
 const LIMITE_MS = 60_000;
@@ -34,13 +35,13 @@ export function crearConsultas(hoy, maximo = BUSQUEDAS_POR_DIA) {
     { query: 'gran apertura carnicería Santiago de Chile precios de inauguración' },
     { query: 'nueva carnicería abre sus puertas Región Metropolitana Chile' },
     // En Tavily, "site:instagram.com" se pide con include_domains.
-    { query: 'carnicería inauguración Santiago', include_domains: instagram },
+    { query: 'carnicería inauguración Santiago Chile', include_domains: instagram },
     { query: 'carnicería próxima apertura nueva sucursal Santiago Chile', include_domains: instagram },
     { query: 'carnicería gran inauguración Santiago Chile', include_domains: ['facebook.com'] },
     { query: 'carnicería nueva inauguración Santiago Chile ofertas', include_domains: ['tiktok.com'] },
   ];
   const cadenas = CADENAS.map(({ nombre }) => ({
-    query: `"${nombre}" carnicería nueva sucursal inauguración Santiago`,
+    query: `"${nombre}" carnicería nueva sucursal inauguración Santiago Chile`,
   }));
   const fijas = [...generales, ...cadenas].slice(0, maximo);
 
@@ -140,15 +141,20 @@ export function clasificar(resultados, hoy) {
   const vistos = new Set();
   const aceptados = [];
   const descartes = new Map();
+  const casi = [];
   for (const resultado of resultados) {
     const clave = urlCanonica(resultado.url);
     if (vistos.has(clave)) continue;
     vistos.add(clave);
     const veredicto = evaluar(resultado, hoy);
-    if (veredicto.aceptado) aceptados.push(veredicto.registro);
-    else descartes.set(veredicto.razon, (descartes.get(veredicto.razon) ?? 0) + 1);
+    if (veredicto.aceptado) {
+      aceptados.push(veredicto.registro);
+      continue;
+    }
+    descartes.set(veredicto.razon, (descartes.get(veredicto.razon) ?? 0) + 1);
+    if (veredicto.candidato) casi.push({ ...veredicto, titulo: resultado.title, url: resultado.url });
   }
-  return { aceptados, descartes, revisados: vistos.size };
+  return { aceptados, descartes, casi, revisados: vistos.size };
 }
 
 /* -------------------------------------------------------------- Ejecución */
@@ -189,7 +195,7 @@ async function principal() {
   // Sin ninguna respuesta no se toca el archivo: la web sigue con lo de ayer.
   if (exitosas === 0) throw ultimoError;
 
-  const { aceptados, descartes, revisados } = clasificar(resultados, hoy);
+  const { aceptados, descartes, casi, revisados } = clasificar(resultados, hoy);
   const { aperturas, nuevas } = fusionar(guardados, aceptados, hoy);
   await guardar({ ultima_actualizacion: ahora.toISOString(), aperturas });
 
@@ -201,6 +207,12 @@ async function principal() {
   console.log('Descartados:');
   for (const [razon, cantidad] of [...descartes].sort((a, b) => b[1] - a[1])) {
     console.log(`  ${String(cantidad).padStart(3)}  ${razon}`);
+  }
+  // Para ajustar el filtro: carnicerías con anuncio de apertura que quedaron fuera.
+  console.log(`Casi aceptados: ${casi.length}`);
+  for (const c of casi.slice(0, CASI_EN_REGISTRO)) {
+    const titulo = String(c.titulo ?? '').replace(/\s+/g, ' ').slice(0, 90);
+    console.log(`  [${c.puntaje}] ${c.razon}: ${titulo} | ${c.url}`);
   }
 
   if (process.env.GITHUB_OUTPUT) await appendFile(process.env.GITHUB_OUTPUT, `nuevas=${nuevas}\n`);

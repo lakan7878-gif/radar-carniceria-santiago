@@ -54,7 +54,7 @@ npm run buscar
 
 ## Cómo decide qué mostrar
 
-`scripts/filtro.js` revisa cada resultado con reglas fijas, sin IA. Para aceptarlo exige que hable de una carnicería, que anuncie una apertura, que esté en la Región Metropolitana y que la fecha se pueda comprobar dentro de los ±30 días. Además suma y resta puntos por palabras clave, y descarta restaurantes, parrilladas, delivery, supermercados, avisos de empleo y otras regiones.
+`scripts/filtro.js` revisa cada resultado con reglas fijas, sin IA. Para aceptarlo exige que hable de una carnicería, que anuncie una apertura, que esté en la Región Metropolitana y que la fecha se pueda comprobar dentro de los ±30 días. Como hay calles y ciudades llamadas Maipú, Independencia o San Pedro en otros países, el nombre de la comuna no basta: pide además una señal de Chile. Además suma y resta puntos por palabras clave, y descarta restaurantes, parrilladas, delivery, supermercados, avisos de empleo y otras regiones.
 
 | En la tarjeta | Significa |
 | --- | --- |
@@ -68,7 +68,7 @@ El filtro puede equivocarse: abre la publicación antes de cruzar la ciudad.
 ## Ajustes frecuentes
 
 - **Agregar una cadena:** lista `CADENAS` en `scripts/filtro.js`.
-- **Aceptar más o menos resultados:** `PUNTAJE_MINIMO` en `scripts/filtro.js`. El registro de cada ejecución en Actions muestra los puntajes y por qué se descartó el resto.
+- **Aceptar más o menos resultados:** `PUNTAJE_MINIMO` en `scripts/filtro.js`. El registro de cada ejecución en Actions muestra los puntajes y, en "Casi aceptados", las carnicerías que quedaron fuera y por qué.
 - **Cambiar la cantidad de búsquedas:** `BUSQUEDAS_POR_DIA` en `scripts/buscar_aperturas.js`. Cada una cuesta un crédito.
 - **Agregar o corregir un local a mano:** edita `data/aperturas.json` y dale un `id` único. El buscador conserva lo que ya está y solo quita lo que cumple 30 días. Si borras un local equivocado, puede volver mientras la publicación siga apareciendo en las búsquedas.
 

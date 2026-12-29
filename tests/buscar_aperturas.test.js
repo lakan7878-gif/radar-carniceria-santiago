@@ -1,6 +1,5 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { COMUNAS } from '../js/comunas.js';
 import { sumarDias } from '../js/fechas.js';
 import { BUSQUEDAS_POR_DIA, ErrorDefinitivo, clasificar, consultarTavily, crearConsultas, fusionar } from '../scripts/buscar_aperturas.js';
@@ -43,18 +42,17 @@ test('reintenta los errores pasajeros y se detiene en los definitivos', async ()
 });
 
 test('fusionar quita ejemplos y vencidos, y no duplica al repetir la búsqueda', () => {
-  const ejemplos = JSON.parse(readFileSync(new URL('../data/aperturas.json', import.meta.url), 'utf8')).aperturas
-    .map((r) => ({ ...r, es_ejemplo: true }));
+  const ejemplo = { id: 'ejemplo', nombre: 'Ejemplo', fecha_apertura: '2027-01-02', precision_fecha: 'exacta', es_ejemplo: true };
   const vencido = { id: 'viejo', nombre: 'Vieja', fecha_apertura: '2026-11-01', precision_fecha: 'exacta' };
   const resultado = {
     title: 'Carnicería Don Ramiro (@carniceriadonramiro)',
     url: 'https://www.instagram.com/p/ABC123/',
-    content: 'donramiro on December 26, 2026: "Gran inauguración 9 de enero en Maipú. Lomo vetado $9.990"',
+    content: 'donramiro on December 26, 2026: "Gran inauguración 9 de enero en Maipú, Santiago. Lomo vetado $9.990"',
   };
   const { aceptados, revisados } = clasificar([resultado, { ...resultado, url: `${resultado.url}?utm_source=x` }], HOY);
   assert.equal(revisados, 1);
 
-  const primera = fusionar([...ejemplos, vencido], aceptados, HOY);
+  const primera = fusionar([ejemplo, vencido], aceptados, HOY);
   assert.equal(primera.nuevas, 1);
   assert.equal(primera.aperturas.length, 1);
 

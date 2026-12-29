@@ -5,6 +5,8 @@
 // dentro de ±30 días. Para aceptar, exige cuatro cosas y además un puntaje:
 //   1. que hable de una carnicería       3. que esté en la Región Metropolitana
 //   2. que anuncie una apertura          4. que la fecha se pueda comprobar
+// El nombre de una comuna no basta para la 3: también hay Maipú, Independencia
+// o San Pedro en Argentina y México, así que se pide además una señal de Chile.
 
 import { COMUNAS } from '../js/comunas.js';
 import { VENTANA_DIAS, diasEntre, esFechaISO, sumarDias } from '../js/fechas.js';
@@ -78,7 +80,7 @@ const CORTES =
   /\b(?:lomo (?:vetado|liso)|posta (?:negra|rosada|paleta)|huachalomo|asado (?:carnicero|de tira)|abastero|entrana|sobrecostilla|tapapecho|punta (?:paleta|picana|de ganso)|plateada|osobuco|longanizas?|vacuno|chuletas?|pulpa de cerdo)\b/g;
 
 const SENAL_CHILE =
-  /\bchile\b|\bchilen[oa]s?\b|\bregion metropolitana\b|\bsantiago centro\b|\+ ?56\b|\bgran santiago\b/;
+  /\bchile\b|\bchilen[oa]s?\b|[#@][\w.]*chile|\bregion metropolitana\b|\bsantiago centro\b|\+ ?56 ?[29]|\bgran santiago\b|\b[a-z\d-]{3,}\.cl\b/;
 
 /** Lo que resta puntos. `veto` descarta sin mirar el puntaje. */
 const NEGATIVAS = [
@@ -103,9 +105,20 @@ const DOMINIOS_DESCARTADOS = [
 ];
 export { DOMINIOS_DESCARTADOS };
 
+// Comunas cuyo nombre no se repite en ciudades o calles conocidas de otros países.
+const COMUNAS_UNICAS = new Set([
+  'Puente Alto', 'Santiago Centro', 'Ñuñoa', 'Las Condes', 'Pudahuel', 'Quilicura', 'Peñalolén', 'Macul', 'Conchalí',
+  'Huechuraba', 'Cerro Navia', 'Pedro Aguirre Cerda', 'Lo Espejo', 'Lo Prado', 'La Pintana', 'La Cisterna', 'Vitacura',
+  'Lo Barnechea', 'Buin', 'Paine', 'Padre Hurtado', 'Talagante', 'Melipilla', 'Pirque', 'Calera de Tango',
+  'Isla de Maipo', 'Curacaví', 'Tiltil', 'San José de Maipo', 'María Pinto', 'Alhué',
+]);
+const AVENIDA_DE_SANTIAGO =
+  /\b(?:av(?:da|enida)?\.? (?:los )?pajaritos|irarrazaval|concha y toro|walker martinez|americo vespucio|camino a melipilla|vicuna mackenna|jose joaquin prieto|teniente cruz|rojas magallanes)\b/;
+
+const ENLACE_EXTRANJERO = /\.(?:com|net|org)\.(?:ar|mx|pe|co|uy|ec|ve|bo|py|do|es)\b|\b[a-z\d-]{3,}\.(?:mx|ar)\b/;
 const DOMINIO_EXTRANJERO = /\.(?:ar|mx|pe|co|es|do|uy|ec|ve|bo|py|cr|gt|pa|cu|br|us)$/;
 const LUGAR_EXTRANJERO =
-  /\bsantiago (?:de (?:compostela|los caballeros|cuba|cali|surco|queretaro)|del estero|papasquiaro)\b|\b(?:buenos aires|guaymallen|godoy cruz|jalisco|guadalajara|cdmx|monterrey|nuevo leon|bogota|medellin|santo domingo|galicia|montevideo|asuncion|guayaquil|quito)\b|(?:,|\ben) ?(?:mendoza|argentina|mexico|peru|colombia|espana|uruguay|paraguay|ecuador|venezuela|bolivia|republica dominicana|florida,? (?:usa|ee ?uu)|texas|california)\b/;
+  /\bsantiago (?:de (?:compostela|los caballeros|cuba|cali|surco|queretaro)|del estero|papasquiaro)\b|\b(?:buenos aires|guaymallen|godoy cruz|jalisco|guadalajara|cdmx|monterrey|nuevo leon|bogota|medellin|santo domingo|galicia|montevideo|asuncion|guayaquil|quito|lomas de zamora|olavarria|mar del plata|bahia blanca|tucuman|quilmes|avellaneda|lanus|toluca|puebla|tijuana|chihuahua|sinaloa|coahuila|veracruz|oaxaca|michoacan)\b|(?:,|\ben) ?(?:mendoza|argentina|mexico|peru|colombia|espana|uruguay|paraguay|ecuador|venezuela|bolivia|republica dominicana|florida,? (?:usa|ee ?uu)|texas|california)\b/;
 
 const OTRAS_REGIONES =
   /\b(?:arica|iquique|alto hospicio|antofagasta|calama|copiapo|vallenar|la serena|coquimbo|ovalle|valparaiso|vina del mar|curauma|quilpue|villa alemana|concon|limache|quillota|la calera|san antonio|los andes|san felipe|rancagua|machali|rengo|san fernando|curico|talca|linares|constitucion|chillan|concepcion|talcahuano|hualpen|coronel|san pedro de la paz|los angeles|temuco|villarrica|pucon|angol|valdivia|osorno|puerto (?:montt|varas)|castro|ancud|coyhaique|punta arenas|san pedro de atacama)\b/g;
@@ -130,6 +143,8 @@ const PATRONES_COMUNA = COMUNAS.map((nombre) => {
   };
 });
 
+// "Independencia 2298" o "Maipú N° 107" son calles; "Maipú 15 de enero", no.
+const SIGUE_NUMERO = /^,? ?(?:n[°ºo]?\.? ?|# ?)?\d{2,5}\b(?! de | ?hrs| ?horas|[:/])/;
 const ES_CALLE = /\b(?:av|avda|avenida|calle|camino|pasaje|pje|autopista|metro|parque)\.? (?:a |de )?$/;
 
 /** La comuna mejor respaldada por el texto, o null. */
@@ -141,8 +156,12 @@ function detectarComuna(texto, plano, largoTitulo) {
     for (const { indice } of buscarTodos(patron, plano)) {
       if (COMUNAS_AMBIGUAS.has(nombre) && !/\p{Lu}/u.test(texto[indice])) continue;
       const antes = plano.slice(Math.max(0, indice - 24), indice);
-      if (ES_CALLE.test(antes)) puntos += 0.5;
-      else if (/\d{2,5}[^.\n]{0,20}, ?$/.test(antes)) puntos += 4;
+      const despues = plano.slice(indice + nombre.length, indice + nombre.length + 16);
+      if (ES_CALLE.test(antes) || SIGUE_NUMERO.test(despues)) {
+        puntos += 0.5;
+        continue; // tampoco suma por estar en el título
+      }
+      if (/\d{2,5}[^.\n]{0,20}, ?$/.test(antes)) puntos += 4;
       else if (/\b(?:comuna de|sucursal|local|en|sucursal en|sucursal de) $/.test(antes)) puntos += 3;
       else puntos += 1;
       if (indice < largoTitulo) puntos += 2;
@@ -350,7 +369,8 @@ const OFERTA_CONCRETA = new RegExp(`${PRECIO.source}|\\b\\d{1,2} ?%|\\b[2-4] ?x 
 const OFERTA_VAGA =
   /\bprecios? (?:de )?(?:inauguracion|apertura|locura|bajos?)|\bdescuentos?\b|\bofertas?\b|\bpromocion(?:es)?\b|\bgratis\b|\bregalos?\b|\bsorteos?\b/;
 
-const ENCABEZADO_INSTAGRAM = /[^\n]{0,80}\bon \p{L}{3,9}\.? \d{1,2}, 20\d{2} ?: ?/gu;
+const ENCABEZADO_INSTAGRAM =
+  /[^\n]{0,80}\bon \p{L}{3,9}\.? \d{1,2}, 20\d{2} ?: ?|^#* ?[^\n]{1,80} (?:on|en) (?:Instagram|Facebook|TikTok) ?: ?/gmu;
 
 /** Separa en frases (sin cortar en "Av." o "kg.") y quita emojis, comillas y hashtags. */
 const frases = (texto) =>
@@ -449,7 +469,8 @@ function enlaceSocialEnTexto(texto) {
  */
 export function evaluar(resultado, hoy) {
   let puntaje = 0;
-  const rechazar = (razon) => ({ aceptado: false, puntaje, razon });
+  let candidato = false; // carnicería que anuncia apertura, aunque luego se descarte
+  const rechazar = (razon) => ({ aceptado: false, puntaje, razon, candidato });
 
   let host;
   try {
@@ -481,6 +502,7 @@ export function evaluar(resultado, hoy) {
   const anuncios = buscarTodos(APERTURA, plano);
   if (anuncios.length === 0) return rechazar('no anuncia apertura');
   puntaje += 4;
+  candidato = true;
 
   // Palabras que restan.
   let peor = null;
@@ -496,9 +518,9 @@ export function evaluar(resultado, hoy) {
   }
 
   // 3. ¿Está en la Región Metropolitana?
-  const chile = host.endsWith('.cl') || SENAL_CHILE.test(plano);
-  if (DOMINIO_EXTRANJERO.test(host)) return rechazar('fuera de Chile');
-  if (LUGAR_EXTRANJERO.test(plano) && !chile) return rechazar('fuera de Chile');
+  const chile = host.endsWith('.cl') || SENAL_CHILE.test(plano) || SENAL_CHILE.test(aplanar(completo));
+  if (DOMINIO_EXTRANJERO.test(host) || ENLACE_EXTRANJERO.test(resultado.url.toLowerCase())) return rechazar('fuera de Chile');
+  if ((LUGAR_EXTRANJERO.test(plano) || ENLACE_EXTRANJERO.test(plano)) && !chile) return rechazar('fuera de Chile');
   const comuna = detectarComuna(texto, plano, titulo.length);
   const otras = buscarTodos(OTRAS_REGIONES, plano).filter(
     ({ indice }) => !ES_CALLE.test(plano.slice(Math.max(0, indice - 24), indice)),
@@ -506,7 +528,10 @@ export function evaluar(resultado, hoy) {
   const comunaEnTitulo = comuna && tituloPlano.includes(aplanar(comuna));
   if (otras.some((o) => o.indice < titulo.length) && !comunaEnTitulo) return rechazar('otra región de Chile');
   if (!comuna && otras.length) return rechazar('otra región de Chile');
-  if (!comuna && !/\bsantiago\b|\bregion metropolitana\b/.test(plano)) return rechazar('sin ubicación en Santiago');
+  const santiago = /\bsantiago\b|\bregion metropolitana\b/.test(plano);
+  if (!comuna && !santiago) return rechazar('sin ubicación en Santiago');
+  const respaldo = comuna && (COMUNAS_UNICAS.has(comuna) || santiago || cadena || AVENIDA_DE_SANTIAGO.test(plano));
+  if (!chile && !respaldo) return rechazar('sin señal de que sea en Chile');
   puntaje += comuna ? 3 : 1;
   if (chile) puntaje += 1;
 

@@ -74,7 +74,7 @@ test('lee letras decorativas de redes sociales', () => {
   const r = aceptar({
     title: 'Carnes El Roble (@carneselroble)',
     url: 'https://www.instagram.com/p/DEC0/',
-    content: 'carneselroble on December 27, 2026: "𝗚𝗿𝗮𝗻 𝗜𝗻𝗮𝘂𝗴𝘂𝗿𝗮𝗰𝗶𝗼́𝗻 el 5 de enero en San Bernardo"',
+    content: 'carneselroble on December 27, 2026: "𝗚𝗿𝗮𝗻 𝗜𝗻𝗮𝘂𝗴𝘂𝗿𝗮𝗰𝗶𝗼́𝗻 el 5 de enero en San Bernardo, Chile"',
   });
   assert.equal(r.fecha_apertura, '2027-01-05');
   assert.equal(r.comuna, 'San Bernardo');
@@ -122,7 +122,7 @@ const instagram = (cuenta, dia, texto) => ({
 });
 
 test('el horario de atención no se lee como fecha', () => {
-  const r = aceptar(instagram('carnesdonjose', 21, '¡YA ABRIMOS! Nueva sucursal en Av. La Florida 9650, La Florida. Horario lunes a sábado 9 a 20 hrs.'));
+  const r = aceptar(instagram('carnesdonjose', 21, '¡YA ABRIMOS! Nueva sucursal en Av. La Florida 9650, La Florida. Horario lunes a sábado 9 a 20 hrs. #carniceriachile'));
   assert.equal(r.precision_fecha, 'estimada');
   assert.equal(r.fecha_apertura, '2026-12-21');
   assert.equal(r.nombre, '@carnesdonjose');
@@ -167,6 +167,24 @@ test('descarta otras regiones y otros países', () => {
   descartar({ title: 'Nueva carnicería', content: 'Carnicería Sur abre sus puertas en Temuco, Chile.', ...fecha }, 'otra región de Chile');
   descartar({ title: 'Nueva carnicería en Maipú', content: 'Gran inauguración en Maipú, Mendoza, Argentina.', url: 'https://diario.com.ar/x', ...fecha }, 'fuera de Chile');
   descartar({ title: 'Carnicería Pepe', content: 'Inauguración de la carnicería en Santiago de Compostela.', url: 'https://nota.com/x', ...fecha }, 'fuera de Chile');
+});
+
+// Los tres primeros resultados reales que el filtro aceptó por error.
+test('una calle o ciudad extranjera con nombre de comuna no es Santiago', () => {
+  const fecha = { published_date: '2026-12-22' };
+  descartar({ title: 'Cámara Lomas de Zamora on Instagram', url: 'https://www.instagram.com/reel/DgzsfVgxVAs', content: '# Cámara Lomas de Zamora on Instagram: Carnes La Cabaña, empresa socia de nuestra Cámara, inauguró una nueva sucursal ubicada en Maipú 107. Carnicería', ...fecha });
+  descartar({ title: 'Carnes BP', url: 'https://www.facebook.com/groups/publika.com.mx/posts/29605861549081846', content: '¡Ya abrimos nuestra nueva sucursal de Carnes BP! Carnicería en San Pedro', ...fecha }, 'fuera de Chile');
+  descartar({ title: 'Radio Coronel Olavarría', url: 'https://www.facebook.com/RadioCoronelOlavarria/posts/1879201157538844', content: 'En estas fiestas, la carne está en Charcutería y Carnicería Castillo, ahora también en su nueva sucursal de Independencia 2298, esquina Rivadavia. Ofertas en roast beef a $15.000 el kilo.', ...fecha });
+});
+
+test('una comuna de nombre repetido necesita otra señal de Chile', () => {
+  const nota = (texto) => ({ title: 'Carnicería El Trébol', url: 'https://www.instagram.com/p/TREBOL/', content: `eltrebol on December 26, 2026: "Gran inauguración el 5 de enero ${texto}"` });
+  descartar(nota('en Maipú. Lomo a $9.990'), 'sin señal de que sea en Chile');
+  aceptar(nota('en Maipú, Santiago. Lomo a $9.990'));
+  aceptar(nota('en Maipú. #carniceriaschile'));
+  aceptar(nota('en Maipú, Av. Pajaritos 2840'));
+  aceptar(nota('en Maipú. WhatsApp +56 9 1234 5678'));
+  aceptar(nota('en Quilicura')); // no hay otra Quilicura
 });
 
 test('reconoce el mismo enlace escrito de otra forma', () => {
