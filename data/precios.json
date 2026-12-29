@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-29T14:49:31.006Z",
+  "ultima_actualizacion": "2026-12-29T15:09:42.730Z",
   "tiendas": [
     {
       "id": "dona-carne",
@@ -2211,19 +2211,6 @@
     },
     {
       "corte": "lomo-centro",
-      "tienda": "lider",
-      "producto": "Medallones de Cerdo Lomo Centro 750 g",
-      "precio_kilo": 5320,
-      "antes_kilo": 8653,
-      "kilos": 0.75,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.lider.cl/ip/Medallones-de-Cerdo-Lomo-Centro-750-g/00780961171478",
-      "visto_el": "2026-12-29"
-    },
-    {
-      "corte": "lomo-centro",
       "tienda": "el-carnicero",
       "producto": "Caja Lomo Centro 3 kg",
       "precio_kilo": 6090,
@@ -2298,6 +2285,19 @@
       "nota": null,
       "mayorista": false,
       "url": "https://carnibox.cl/products/churrasco-de-lomo-centro",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "lomo-centro",
+      "tienda": "lider",
+      "producto": "Lomo Centro Medallon Cerdo Congelado 500 g",
+      "precio_kilo": 7580,
+      "antes_kilo": 8780,
+      "kilos": 0.5,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Lomo-Centro-Medallon-Cerdo-Congelado-500-g/00780463364156",
       "visto_el": "2026-12-29"
     },
     {
@@ -4733,6 +4733,19 @@
     },
     {
       "corte": "sobrecostilla",
+      "tienda": "la-carne",
+      "producto": "Sobre Costilla Paraguaya V – Pieza Entera $12.690.- EL KILO",
+      "precio_kilo": 12690,
+      "antes_kilo": null,
+      "kilos": 2,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://lacarne.cl/producto/sobre-costilla-v/",
+      "visto_el": "2026-12-29"
+    },
+    {
+      "corte": "sobrecostilla",
       "tienda": "productor",
       "producto": "Sobrecostilla",
       "precio_kilo": 12998,
@@ -4742,19 +4755,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://carnesproductor.cl/producto/sobrecostilla/",
-      "visto_el": "2026-12-29"
-    },
-    {
-      "corte": "sobrecostilla",
-      "tienda": "la-carne",
-      "producto": "Sobrecostilla nacional de vara seleccionada",
-      "precio_kilo": 13990,
-      "antes_kilo": null,
-      "kilos": null,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://lacarne.cl/producto/sobrecostilla-v/",
       "visto_el": "2026-12-29"
     },
     {
