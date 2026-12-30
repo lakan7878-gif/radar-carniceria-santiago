@@ -1,4 +1,22 @@
 {
-  "ultima_actualizacion": "2026-12-29T14:49:53.158Z",
-  "aperturas": []
+  "ultima_actualizacion": "2026-12-30T18:44:32.358Z",
+  "aperturas": [
+    {
+      "id": "local-2dc21fa81dc5",
+      "nombre": "Carnes Y Costillas",
+      "cadena": null,
+      "comuna": "Buin",
+      "direccion": null,
+      "fecha_apertura": "2026-12-23",
+      "precision_fecha": "estimada",
+      "fecha_publicacion": "2026-12-23",
+      "oferta": null,
+      "oferta_verificada": false,
+      "motivo": "Nueva sucursal ubicada en la comuna de Buin.",
+      "url_red_social": "https://www.instagram.com/reel/DhTRIaqPfQV",
+      "url_fuente": "https://www.instagram.com/reel/DhTRIaqPfQV",
+      "puntaje": 12,
+      "detectada_el": "2026-12-30"
+    }
+  ]
 }

@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-30T12:38:38.487Z",
+  "ultima_actualizacion": "2026-12-30T18:44:02.576Z",
   "tiendas": [
     {
       "id": "dona-carne",
@@ -1665,6 +1665,19 @@
     },
     {
       "corte": "entrana",
+      "tienda": "jumbo",
+      "producto": "Entraña Al Vacío",
+      "precio_kilo": 18990,
+      "antes_kilo": null,
+      "kilos": 1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.jumbo.cl/entranas-cat-v-2/p",
+      "visto_el": "2026-12-30"
+    },
+    {
+      "corte": "entrana",
       "tienda": "unimarc",
       "producto": "Entraña vacuno Importado al vacío 1.8 Kg",
       "precio_kilo": 18990,
@@ -1713,19 +1726,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://lacarne.cl/producto/entrana-v-paraguaya/",
-      "visto_el": "2026-12-30"
-    },
-    {
-      "corte": "entrana",
-      "tienda": "jumbo",
-      "producto": "Entraña Americana Farmers Al Vacío",
-      "precio_kilo": 33990,
-      "antes_kilo": null,
-      "kilos": 1,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.jumbo.cl/entrana-eeuu-v-va/p",
       "visto_el": "2026-12-30"
     },
     {
@@ -1939,14 +1939,14 @@
     {
       "corte": "ganso",
       "tienda": "el-carnicero",
-      "producto": "Ganso Imp. Cat. V 1 kg",
-      "precio_kilo": 11390,
+      "producto": "Ganso Nacional 1 Kg",
+      "precio_kilo": 11290,
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
       "nota": null,
       "mayorista": false,
-      "url": "https://www.elcarnicero.cl/ganso-importado-1-kg",
+      "url": "https://www.elcarnicero.cl/ganso-nacional-1-kg",
       "visto_el": "2026-12-30"
     },
     {
@@ -2055,15 +2055,15 @@
     },
     {
       "corte": "huachalomo",
-      "tienda": "bendita-carne",
-      "producto": "Huachalomo Categoría V",
-      "precio_kilo": 10460,
+      "tienda": "el-carnicero",
+      "producto": "Huachalomo Nacional 1 kg",
+      "precio_kilo": 10990,
       "antes_kilo": null,
-      "kilos": 20,
-      "formato": "caja de 20 kg",
+      "kilos": 1,
+      "formato": null,
       "nota": null,
-      "mayorista": true,
-      "url": "https://benditacarne.cl/shop/huachalomo/",
+      "mayorista": false,
+      "url": "https://www.elcarnicero.cl/huachalomo-nacional-1-kg",
       "visto_el": "2026-12-30"
     },
     {
@@ -2103,19 +2103,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/huachalomo-1kg/",
-      "visto_el": "2026-12-30"
-    },
-    {
-      "corte": "huachalomo",
-      "tienda": "el-carnicero",
-      "producto": "Huachalomo Imp. Cat. V 1 kg",
-      "precio_kilo": 11290,
-      "antes_kilo": null,
-      "kilos": 1,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.elcarnicero.cl/huachalomo-importado-1-kg",
       "visto_el": "2026-12-30"
     },
     {
@@ -2432,6 +2419,19 @@
     },
     {
       "corte": "lomo-liso",
+      "tienda": "el-carnicero",
+      "producto": "Lomo Liso Nacional 1 kg",
+      "precio_kilo": 16290,
+      "antes_kilo": null,
+      "kilos": 1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.elcarnicero.cl/lomo-liso-nacional-1-kg",
+      "visto_el": "2026-12-30"
+    },
+    {
+      "corte": "lomo-liso",
       "tienda": "unimarc",
       "producto": "Lomo liso vacuno al vacío 1.9 Kg",
       "precio_kilo": 16390,
@@ -2454,19 +2454,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/lomo-liso-categoria-v/",
-      "visto_el": "2026-12-30"
-    },
-    {
-      "corte": "lomo-liso",
-      "tienda": "el-carnicero",
-      "producto": "Lomo Liso Imp. Cat. V 1 kg",
-      "precio_kilo": 16990,
-      "antes_kilo": null,
-      "kilos": 1,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.elcarnicero.cl/lomo-liso-importado-1-kg",
       "visto_el": "2026-12-30"
     },
     {
@@ -2680,14 +2667,14 @@
     {
       "corte": "lomo-vetado",
       "tienda": "el-carnicero",
-      "producto": "Lomo Vetado Imp. Cat. V 1 kg",
+      "producto": "Lomo Vetado Nacional 1 kg",
       "precio_kilo": 18990,
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
       "nota": null,
       "mayorista": false,
-      "url": "https://www.elcarnicero.cl/lomo-vetado-importado-1-kg",
+      "url": "https://www.elcarnicero.cl/lomo-vetado-nacional-1-kg",
       "visto_el": "2026-12-30"
     },
     {
@@ -3187,14 +3174,14 @@
     {
       "corte": "plateada",
       "tienda": "unimarc",
-      "producto": "Plateada vacuno angus Azul Natural Beef al vacío 1.5 Kg",
+      "producto": "Plateada vacuno Wagyu Beef al vacío 1.6 Kg",
       "precio_kilo": 8990,
-      "antes_kilo": 22690,
-      "kilos": 2.4,
+      "antes_kilo": 19690,
+      "kilos": 1.6,
       "formato": null,
       "nota": null,
       "mayorista": false,
-      "url": "https://www.unimarc.cl/product/plateada-vco-argentina-anb-kg",
+      "url": "https://www.unimarc.cl/product/plateada-vacuno-wagyu-nacional-granel-aprox-1-kg",
       "visto_el": "2026-12-30"
     },
     {
@@ -3238,6 +3225,19 @@
     },
     {
       "corte": "plateada",
+      "tienda": "el-carnicero",
+      "producto": "Plateada Nacional 1 kg",
+      "precio_kilo": 10990,
+      "antes_kilo": null,
+      "kilos": 1,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.elcarnicero.cl/plateada-nacional-1-kg",
+      "visto_el": "2026-12-30"
+    },
+    {
+      "corte": "plateada",
       "tienda": "santacarne",
       "producto": "Plateada Categoría V",
       "precio_kilo": 10998,
@@ -3247,19 +3247,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://santacarne.cl/product/plateada-categoria-v/",
-      "visto_el": "2026-12-30"
-    },
-    {
-      "corte": "plateada",
-      "tienda": "el-carnicero",
-      "producto": "Plateada Imp. Cat. V 1 kg",
-      "precio_kilo": 11290,
-      "antes_kilo": null,
-      "kilos": 1,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.elcarnicero.cl/plateada-importada-1-kg",
       "visto_el": "2026-12-30"
     },
     {
@@ -3394,32 +3381,6 @@
     },
     {
       "corte": "pollo-ganso",
-      "tienda": "cold-protein",
-      "producto": "Pollo Ganso",
-      "precio_kilo": 10950,
-      "antes_kilo": null,
-      "kilos": null,
-      "formato": "pieza entera o caja",
-      "nota": null,
-      "mayorista": true,
-      "url": "https://coldprotein.cl/producto/pollo-ganso/",
-      "visto_el": "2026-12-30"
-    },
-    {
-      "corte": "pollo-ganso",
-      "tienda": "cold-protein",
-      "producto": "Pollo Ganso",
-      "precio_kilo": 11700,
-      "antes_kilo": null,
-      "kilos": null,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://coldprotein.cl/producto/pollo-ganso/",
-      "visto_el": "2026-12-30"
-    },
-    {
-      "corte": "pollo-ganso",
       "tienda": "andres",
       "producto": "Pollo ganso",
       "precio_kilo": 11990,
@@ -3460,14 +3421,14 @@
     {
       "corte": "pollo-ganso",
       "tienda": "el-carnicero",
-      "producto": "Pollo Ganso Imp. Cat. V 1 kg",
-      "precio_kilo": 12990,
+      "producto": "Pollo Ganso Nacional 1 kg",
+      "precio_kilo": 12790,
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
       "nota": null,
       "mayorista": false,
-      "url": "https://www.elcarnicero.cl/pollo-ganso-importado-1-kg",
+      "url": "https://www.elcarnicero.cl/pollo-ganso-nacional-1-kg",
       "visto_el": "2026-12-30"
     },
     {
@@ -4435,14 +4396,14 @@
     {
       "corte": "punta-picana",
       "tienda": "el-carnicero",
-      "producto": "Punta Picana Imp. Cat. V 1 kg",
-      "precio_kilo": 13490,
+      "producto": "Punta Picana Nacional 1 kg",
+      "precio_kilo": 12990,
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
       "nota": null,
       "mayorista": false,
-      "url": "https://www.elcarnicero.cl/punta-picana-importada-1-kg",
+      "url": "https://www.elcarnicero.cl/punta-picana-nacional-1-kg",
       "visto_el": "2026-12-30"
     },
     {
