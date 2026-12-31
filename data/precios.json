@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2026-12-31T13:23:02.307Z",
+  "ultima_actualizacion": "2026-12-31T19:02:30.237Z",
   "tiendas": [
     {
       "id": "dona-carne",
@@ -218,19 +218,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://deliverybeef.cl/producto/abastero-importado/",
-      "visto_el": "2026-12-31"
-    },
-    {
-      "corte": "abastero",
-      "tienda": "jumbo",
-      "producto": "Abastero al Vacío 1.7 kg aprox.",
-      "precio_kilo": 11990,
-      "antes_kilo": null,
-      "kilos": 1.7,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.jumbo.cl/abastero-cat-v/p",
       "visto_el": "2026-12-31"
     },
     {
@@ -587,14 +574,14 @@
     {
       "corte": "asado-tira",
       "tienda": "lider",
-      "producto": "V ASADO DE TIRA 4 CM NACIONAL MOLLENDO",
+      "producto": "V ASADO DE TIRA 4 CM NACIONAL FRIGO",
       "precio_kilo": 20990,
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
       "nota": null,
       "mayorista": false,
-      "url": "https://www.lider.cl/ip/V-ASADO-DE-TIRA-4-CM-NACIONAL-MOLLENDO/00209507000000",
+      "url": "https://www.lider.cl/ip/V-ASADO-DE-TIRA-4-CM-NACIONAL-FRIGO/00209507000000",
       "visto_el": "2026-12-31"
     },
     {
@@ -1210,6 +1197,19 @@
     },
     {
       "corte": "chuleta-centro",
+      "tienda": "jumbo",
+      "producto": "Chuleta Centro Super Cerdo 550 g",
+      "precio_kilo": 6891,
+      "antes_kilo": 9436,
+      "kilos": 0.55,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.jumbo.cl/chuleta-super-cerdo-centro-550-g/p",
+      "visto_el": "2026-12-31"
+    },
+    {
+      "corte": "chuleta-centro",
       "tienda": "los-compadres",
       "producto": "Chuleta centro (1 kg)",
       "precio_kilo": 7490,
@@ -1219,19 +1219,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/chuleta-centro-1-kg/",
-      "visto_el": "2026-12-31"
-    },
-    {
-      "corte": "chuleta-centro",
-      "tienda": "jumbo",
-      "producto": "Chuleta Centro Congelada Super Cerdo 750 G",
-      "precio_kilo": 9853,
-      "antes_kilo": null,
-      "kilos": 0.75,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.jumbo.cl/chuleta-centro-iqf-750-gr-2/p",
       "visto_el": "2026-12-31"
     },
     {
@@ -1752,19 +1739,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://www.lider.cl/ip/Carne-de-Vacuno-Filete-2-kg/00360857246000",
-      "visto_el": "2026-12-31"
-    },
-    {
-      "corte": "filete",
-      "tienda": "jumbo",
-      "producto": "Filete al Vacío 2.7 kg aprox.",
-      "precio_kilo": 19490,
-      "antes_kilo": null,
-      "kilos": 2.7,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.jumbo.cl/filete-cat-v/p",
       "visto_el": "2026-12-31"
     },
     {
@@ -2900,19 +2874,6 @@
     },
     {
       "corte": "malaya-cerdo",
-      "tienda": "lider",
-      "producto": "Malaya de Cerdo 500 g",
-      "precio_kilo": 13980,
-      "antes_kilo": 17580,
-      "kilos": 0.5,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.lider.cl/ip/Malaya-de-Cerdo-500-g/00780462474066",
-      "visto_el": "2026-12-31"
-    },
-    {
-      "corte": "malaya-cerdo",
       "tienda": "el-carnicero",
       "producto": "Malaya Cerdo 1 kg",
       "precio_kilo": 14990,
@@ -2922,6 +2883,19 @@
       "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/malaya-cerdo-1-kg",
+      "visto_el": "2026-12-31"
+    },
+    {
+      "corte": "malaya-cerdo",
+      "tienda": "lider",
+      "producto": "Malaya de Cerdo 900 g",
+      "precio_kilo": 15989,
+      "antes_kilo": null,
+      "kilos": 0.9,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Malaya-de-Cerdo-900-g/00780961171112",
       "visto_el": "2026-12-31"
     },
     {
@@ -3602,6 +3576,19 @@
     },
     {
       "corte": "posta-negra",
+      "tienda": "santa-isabel",
+      "producto": "Posta Negra al Vacío 1.6 kg aprox.",
+      "precio_kilo": 13490,
+      "antes_kilo": null,
+      "kilos": 1.6,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.santaisabel.cl/posta-negra-cat-v-15/p",
+      "visto_el": "2026-12-31"
+    },
+    {
+      "corte": "posta-negra",
       "tienda": "santacarne",
       "producto": "Posta Negra Categoría V",
       "precio_kilo": 13498,
@@ -3715,19 +3702,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://apunto.cl/posta-negra-a-punto-congelado",
-      "visto_el": "2026-12-31"
-    },
-    {
-      "corte": "posta-negra",
-      "tienda": "santa-isabel",
-      "producto": "Bistec de Posta Negra",
-      "precio_kilo": 25990,
-      "antes_kilo": null,
-      "kilos": 0.3,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.santaisabel.cl/bistec-de-posta-negra-kg/p",
       "visto_el": "2026-12-31"
     },
     {
