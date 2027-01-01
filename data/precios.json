@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2027-01-01T13:33:14.185Z",
+  "ultima_actualizacion": "2027-01-01T19:04:34.025Z",
   "tiendas": [
     {
       "id": "dona-carne",
@@ -1146,14 +1146,14 @@
     {
       "corte": "chuleta-centro",
       "tienda": "santa-isabel",
-      "producto": "Chuleta Centro Congelada Super Cerdo 750 G",
-      "precio_kilo": 5853,
-      "antes_kilo": 9320,
-      "kilos": 0.75,
+      "producto": "Chuleta Centro Cerdo Porcionada Super",
+      "precio_kilo": 5790,
+      "antes_kilo": null,
+      "kilos": 1,
       "formato": null,
       "nota": null,
       "mayorista": false,
-      "url": "https://www.santaisabel.cl/chuleta-centro-750-g-1712073/p",
+      "url": "https://www.santaisabel.cl/chuleta-cent-cerdo-porc-super-kg-2/p",
       "visto_el": "2027-01-01"
     },
     {
@@ -1718,14 +1718,14 @@
     {
       "corte": "entrana",
       "tienda": "jumbo",
-      "producto": "Entraña Americana Brawley Al Vacío",
-      "precio_kilo": 29990,
+      "producto": "Entraña Americana Farmers Al Vacío",
+      "precio_kilo": 28990,
       "antes_kilo": null,
       "kilos": 1,
       "formato": null,
       "nota": null,
       "mayorista": false,
-      "url": "https://www.jumbo.cl/entrana-usa-cat-v-kg-brawley/p",
+      "url": "https://www.jumbo.cl/entrana-eeuu-v-va/p",
       "visto_el": "2027-01-01"
     },
     {
@@ -1886,6 +1886,19 @@
     },
     {
       "corte": "ganso",
+      "tienda": "santa-isabel",
+      "producto": "Ganso al Vacío 1.6 kg aprox.",
+      "precio_kilo": 9690,
+      "antes_kilo": null,
+      "kilos": 1.6,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.santaisabel.cl/ganso-cat-v-15/p",
+      "visto_el": "2027-01-01"
+    },
+    {
+      "corte": "ganso",
       "tienda": "jumbo",
       "producto": "Ganso al Vacío 1.6 kg aprox.",
       "precio_kilo": 10190,
@@ -1908,19 +1921,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://www.unimarc.cl/product/ganso-vacuno-porc-kg",
-      "visto_el": "2027-01-01"
-    },
-    {
-      "corte": "ganso",
-      "tienda": "santa-isabel",
-      "producto": "Ganso al Vacío 1.6 kg aprox.",
-      "precio_kilo": 10990,
-      "antes_kilo": null,
-      "kilos": 1.6,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.santaisabel.cl/ganso-cat-v-15/p",
       "visto_el": "2027-01-01"
     },
     {
@@ -2913,6 +2913,19 @@
     },
     {
       "corte": "malaya-cerdo",
+      "tienda": "santa-isabel",
+      "producto": "Malaya Cerdo Super Cerdo 400 g",
+      "precio_kilo": 16725,
+      "antes_kilo": null,
+      "kilos": 0.4,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.santaisabel.cl/malaya-de-cerdo-super-cerdo-400-gr-1983613/p",
+      "visto_el": "2027-01-01"
+    },
+    {
+      "corte": "malaya-cerdo",
       "tienda": "los-compadres",
       "producto": "Malaya (1 kg)",
       "precio_kilo": 16990,
@@ -2922,19 +2935,6 @@
       "nota": null,
       "mayorista": false,
       "url": "https://carnesloscompadres.com/malaya-1-kg/",
-      "visto_el": "2027-01-01"
-    },
-    {
-      "corte": "malaya-cerdo",
-      "tienda": "santa-isabel",
-      "producto": "Malaya Cerdo Super Cerdo 400 g",
-      "precio_kilo": 17225,
-      "antes_kilo": null,
-      "kilos": 0.4,
-      "formato": null,
-      "nota": null,
-      "mayorista": false,
-      "url": "https://www.santaisabel.cl/malaya-de-cerdo-super-cerdo-400-gr-1983613/p",
       "visto_el": "2027-01-01"
     },
     {
