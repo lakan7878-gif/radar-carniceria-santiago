@@ -1,5 +1,5 @@
 {
-  "ultima_actualizacion": "2027-01-02T14:34:58.239Z",
+  "ultima_actualizacion": "2027-01-02T17:33:58.117Z",
   "tiendas": [
     {
       "id": "dona-carne",
@@ -2883,6 +2883,19 @@
       "nota": null,
       "mayorista": false,
       "url": "https://www.elcarnicero.cl/malaya-cerdo-1-kg",
+      "visto_el": "2027-01-02"
+    },
+    {
+      "corte": "malaya-cerdo",
+      "tienda": "lider",
+      "producto": "Malaya de Cerdo 900 g",
+      "precio_kilo": 15989,
+      "antes_kilo": null,
+      "kilos": 0.9,
+      "formato": null,
+      "nota": null,
+      "mayorista": false,
+      "url": "https://www.lider.cl/ip/Malaya-de-Cerdo-900-g/00780961171112",
       "visto_el": "2027-01-02"
     },
     {
